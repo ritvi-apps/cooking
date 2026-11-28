@@ -7,35 +7,19 @@ becomes, and what pairs with it. 100% vegetarian. See `README.md`.
 
 **Status:** design only. There is no application and nothing is deployed. The
 static design set in `.context/designs/` is the product's only source of
-truth.
-
-## Layout
-
-```
-README.md      what the product is
-AGENTS.md      the agent contract (imported above)
-.context/      everything else — see .context/README.md
-.claude/       the four wiki skills
-```
-
-## Stack
-
-- **Markup:** static HTML, one page per file, built from components (a Babul set)
-- **Styling:** Tailwind via the pinned CDN, `tokens.js`, plus `web/styles.css`
-- **Icons:** lucide, by name
-- **Behaviour:** none. No script renders a screen
+truth. No script renders a screen.
 
 ## Vocabulary
 
-- **Ingredient** — a thing you cook with. It has a category.
-- **Dossier** — everything about one ingredient on one page.
-- **Journey** — a graph of what a raw ingredient can become. Legacy; being
+- **Ingredient**: a thing you cook with. It has a category.
+- **Dossier**: everything about one ingredient on one page.
+- **Journey**: a graph of what a raw ingredient can become. Legacy; being
   folded into dossiers.
-- **Step page** — one transformation, as big numbered steps.
-- **Pairing** — two things that go together or fight, with the reason.
-- **Skill state** — solid, learning or todo.
+- **Step page**: one transformation, as big numbered steps.
+- **Pairing**: two things that go together or fight, with the reason.
+- **Skill state**: solid, learning or todo.
 
 ## Wiki
 
 `.context/wiki/` is the knowledge base. Read `.claude/rules/wiki.md` before
-touching a page. Skills: `/ingest`, `/ask`, `/wiki-lint`, `/decision`.
+touching a page.
