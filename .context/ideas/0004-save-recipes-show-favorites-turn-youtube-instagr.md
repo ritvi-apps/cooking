@@ -1,17 +1,19 @@
 ---
 id: IDEA-0004
 status: draft
-last-verified: 2026-11-04
+last-verified: 2026-11-30
 ---
 # Save recipes, show favorites, turn YouTube/Instagram/TikTok video links into step-by-step recipes with AI
 
 ## Summary
 A personal cookbook: paste a YouTube, Instagram or TikTok link and get clean ingredients and numbered steps back, then save it, mark favorites and find it again.
+Added 2026-11-30: Facebook links and audio clips as input; scale servings; scale a dish as a side or a main; detect ingredients the video shows but does not say; share approved recipes.
 Market review: [video-recipe-market](../wiki/synthesis/video-recipe-market.md).
 
 ## Decision
-- Worth building: no — 18+ apps already do all three parts, and the leader has 327k ratings, funding and about $2M a year (estimate). See [video-recipe-market](../wiki/synthesis/video-recipe-market.md).
-- Kill reason checked: "someone already does it well, for free or cheap". The review found it: ReciMe, Deglaze, Pestle and Flavorish each cover save, favorites, video import and cook mode.
+- Worth building: no (re-checked 2026-11-30) — at least 35 apps already import from video links, 25 of them new in 2025–2026. On-screen ingredient detection is already in Deglaze, Pluck and ReciReel; serving scaling, Facebook and sharing are in all the big ones. See [video-recipe-market](../wiki/synthesis/video-recipe-market.md).
+- Kill reason checked: "someone already does it well, for free or cheap". Found again. The only feature no app claims is side-vs-main scaling, too small to sell an app on.
+- Earnings fact: the visible indie apps in this exact niche make $0–$268 a month (TrustMRR, verified); the leader is funded and modeled at $1M+ a month.
 - For the owner's own use: use the free tier of an existing app (Pestle or Deglaze). hamburg stays the cookbook of dishes that were cooked and liked ([growth-rule](../wiki/concepts/growth-rule.md)).
 - Revisit if: a test shows these apps fail on Hindi or Hinglish cooking videos, or on Indian vegetarian dishes. Test it by importing 10 such links into each of the top 3 apps and counting the wrong imports.
 
@@ -43,3 +45,4 @@ Market review: [video-recipe-market](../wiki/synthesis/video-recipe-market.md).
 ## Verdict
 - 2026-11-04 · do-it-differently · stopped · C-02, C-04, C-05, C-14 · Save recipes, show favorites, turn YouTube/Instagram/TikTok video links into step-by-step recipes with AI
 - 2026-11-04 · push-back · stopped · C-05, C-06, C-07, C-14 · Video link to step-by-step recipe app, after market review
+- 2026-11-30 · push-back · stopped · C-04, C-05, C-06 · Video/audio link to recipe with scaling, side-vs-main and on-screen ingredients, after a fresh market review
