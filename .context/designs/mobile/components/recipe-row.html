@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — RecipeRow</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="A saved recipe. The creator and platform are always shown: the recipe is theirs." />
+<template><a class="flex items-center gap-3 py-3 no-underline text-inherit border-b border-line"><c-puck kind="{kind}" icon="{icon}" lg></c-puck><div class="flex-1 min-w-0"><p class="text-lg font-semibold truncate">{heading}</p><p class="text-sm text-ink-2 truncate">{creator} · {platform}</p><p class="flex items-center gap-3 text-xs text-ink-3 mt-1"><span class="inline-flex items-center gap-1"><i data-lucide="list-checks" class="w-3.5 h-3.5"></i>{items} ingredients</span><span class="inline-flex items-center gap-1"><i data-lucide="{via-icon}" class="w-3.5 h-3.5"></i>{via}</span></p></div><i data-lucide="chevron-right" class="w-5 h-5 text-ink-3"></i></a></template>
+</head>
+<body data-component="recipe-row" data-group="Library">
+
+<div class="cells">
+<div class="w-[350px] bg-page px-1"><c-recipe-row kind="spice" icon="flame" heading="Corn ribs" creator="Andy Cooks" platform="TikTok" items="6" via-icon="text" via="Caption"></c-recipe-row></div>
+</div>
+
+</body>
+</html>

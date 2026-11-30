@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>APPNAME — LinkField</title>
   <script src="../../shell.js" data-view="components"></script>
-  <meta name="description" content="Paste a link. The share sheet does the same without pasting." />
-<template><div class="panel flex items-center gap-2 p-1.5 pl-3"><i data-lucide="link" class="w-5 h-5 text-ink-3"></i><span class="flex-1 text-sm truncate {value?text-ink:text-ink-3}">{value|Paste a TikTok, Instagram, YouTube or Facebook link}</span><a class="h-9 px-3.5 rounded-pill bg-sunken text-sm font-semibold grid place-items-center no-underline text-ink">Paste</a></div></template>
+  <meta name="description" content="Paste a link. Sharing from the post fills it without pasting." />
+<template><div class="panel flex items-center gap-2 p-1.5 pl-3"><i data-lucide="link" class="w-5 h-5 text-ink-3"></i><span class="flex-1 text-sm truncate {value?text-ink font-semibold:text-ink-3}">{value|Paste a recipe link}</span><a class="h-9 px-3.5 rounded-pill bg-brand-50 text-brand-700 text-sm font-bold grid place-items-center no-underline">Paste</a></div></template>
 </head>
 <body data-component="link-field" data-group="Import">
 
 <div class="cells">
-<c-link-field class="w-[340px]"></c-link-field><c-link-field value="instagram.com/reel/C-PN6mRSkvm" class="w-[340px]"></c-link-field>
+<c-link-field class="w-[340px]"></c-link-field><c-link-field value="youtube.com/shorts/r749pRHjkXQ" class="w-[340px]"></c-link-field>
 </div>
 
 </body>

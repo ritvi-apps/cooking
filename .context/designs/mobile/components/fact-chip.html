@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — FactChip</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="One plain fact about a recipe, read from the post." />
+<template><span class="inline-flex items-center gap-1.5 h-8 px-3 rounded-pill bg-surface border border-line text-sm font-semibold"><i data-lucide="{icon}" class="w-4 h-4 text-brand-600"></i>{label}</span></template>
+</head>
+<body data-component="fact-chip" data-group="Labels">
+
+<div class="cells">
+<c-fact-chip icon="list-checks" label="6 ingredients"></c-fact-chip><c-fact-chip icon="timer" label="Roast 20–25 min"></c-fact-chip>
+</div>
+
+</body>
+</html>

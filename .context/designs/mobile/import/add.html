@@ -5,59 +5,70 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>APPNAME — Add a recipe</title>
   <script src="../../shell.js"></script>
-  <meta name="description" data-state="data" content="A link is in. The same screen opens when the cook shares a post to the app, with the link already filled." />
-  <meta name="description" data-state="reading" content="The caption is read first: it is free and, when it lists the recipe, exact. The video is only read when the caption is not enough." />
-  <meta name="description" data-state="needs-recording" content="The caption has no recipe and the platform gives no video. The app never downloads one; it asks the cook for a screen recording instead." />
-  <meta name="description" data-state="recording" content="Reading a shared screen recording takes 10 to 20 seconds." />
+  <meta name="description" data-state="data" content="A link is in. Sharing a post to the app opens this screen with the link already filled." />
+  <meta name="description" data-state="reading" content="The caption is read first: free and, when it lists the recipe, exact. The video is read only when the caption is not enough. Usually under 20 seconds." />
+  <meta name="description" data-state="needs-recording" content="The caption has no recipe and the platform gives no video. The app never downloads one; it asks the cook for a screen recording." />
+  <meta name="description" data-state="recording" content="A shared screen recording is read in 10 to 20 seconds." />
 </head>
 <body data-page="import/add" data-status="review" data-journeys="Save a recipe">
 
 <div class="stage">
   <div class="phone phone--page">
     <div class="safe-top"></div>
-    <c-top-bar back="../library/library.html" heading="Add a recipe"></c-top-bar>
+    <c-top-bar variant="task" back="../library/library.html" heading="Add a recipe"></c-top-bar>
 
-    <div data-state="data" class="px-5 mt-2 flex flex-col gap-4">
+    <div data-state="data" class="px-5 mt-3 flex flex-col gap-4">
       <c-link-field value="youtube.com/shorts/r749pRHjkXQ"></c-link-field>
-      <div class="panel p-4">
-        <p class="text-label uppercase text-ink-3">Works with</p>
-        <p class="text-base mt-2">TikTok, Instagram, YouTube and Facebook posts. Or share a screen recording of any cooking video.</p>
+      <div class="panel flex items-center gap-3 p-3.5">
+        <span class="puck bg-ing-grain-bg text-ing-grain-fg"><i data-lucide="play"></i></span>
+        <div class="flex-1 min-w-0"><p class="text-base font-semibold truncate">Pohe isn’t only food, it’s an emotion</p><p class="text-xs text-ink-3">Food and Frolic · YouTube Short</p></div>
+      </div>
+      <c-section-label label="We read, in order" class="block mt-2"></c-section-label>
+      <div class="panel px-4 py-1">
+        <div class="flex items-center gap-3 py-3 border-b border-line"><c-source-tag variant="caption"></c-source-tag><p class="text-sm text-ink-2 flex-1">The caption or description</p></div>
+        <div class="flex items-center gap-3 py-3 border-b border-line"><c-source-tag variant="spoken"></c-source-tag><p class="text-sm text-ink-2 flex-1">What is said in the video</p></div>
+        <div class="flex items-center gap-3 py-3"><c-source-tag variant="screen"></c-source-tag><p class="text-sm text-ink-2 flex-1">Text shown on screen</p></div>
       </div>
     </div>
 
-    <div data-state="reading" class="px-5 mt-2 flex flex-col gap-4">
-      <c-link-field value="youtube.com/shorts/r749pRHjkXQ"></c-link-field>
+    <div data-state="reading" class="px-5 mt-3 flex flex-col gap-4">
+      <div class="panel p-4">
+        <div class="flex items-center gap-3"><span class="puck puck--lg bg-ing-grain-bg text-ing-grain-fg"><i data-lucide="utensils"></i></span><div class="flex-1"><div class="skel h-4 w-40"></div><div class="skel h-3 w-24 mt-2"></div></div></div>
+        <div class="mt-4 flex flex-col gap-3"><div class="skel h-3 w-full"></div><div class="skel h-3 w-5/6"></div><div class="skel h-3 w-2/3"></div></div>
+      </div>
       <div class="panel px-4 py-2">
-        <c-read-step variant="done" label="Read the caption"></c-read-step>
+        <c-read-step variant="done" label="Read the caption: 15 ingredients"></c-read-step>
         <c-read-step variant="now" label="Watching the video for amounts"></c-read-step>
         <c-read-step variant="todo" label="Write the recipe"></c-read-step>
       </div>
+      <p class="text-center text-xs text-ink-3">Usually under 20 seconds</p>
     </div>
 
-    <div data-state="needs-recording" class="px-5 mt-2 flex flex-col gap-4">
+    <div data-state="needs-recording" class="px-5 mt-3 flex flex-col gap-4">
       <c-link-field value="instagram.com/reel/Df4BQpwDgEN"></c-link-field>
       <c-notice icon="video" heading="This recipe is only on screen" text="The caption links to a different recipe and lists no ingredients. Share a screen recording of the reel and we read it from there."></c-notice>
-      <div class="panel p-4">
-        <p class="text-label uppercase text-ink-3">How</p>
+      <c-section-label label="How to record" aside="About 1 minute" class="block mt-1"></c-section-label>
+      <div class="panel px-4">
         <c-step-row n="1" text="Open the reel and start a screen recording."></c-step-row>
         <c-step-row n="2" text="Let the reel play to the end, then stop."></c-step-row>
-        <c-step-row n="3" text="Share the recording to APPNAME."></c-step-row>
+        <c-step-row n="3" text="Tap Share on the recording and pick APPNAME."></c-step-row>
       </div>
     </div>
 
-    <div data-state="recording" class="px-5 mt-2 flex flex-col gap-4">
-      <div class="panel flex items-center gap-3 p-3"><i data-lucide="video" class="w-5 h-5 text-ink-3"></i><span class="flex-1 text-sm">Screen recording · 1:29</span></div>
+    <div data-state="recording" class="px-5 mt-3 flex flex-col gap-4">
+      <div class="panel flex items-center gap-3 p-3.5"><span class="puck bg-src-screen-bg text-src-screen"><i data-lucide="video"></i></span><div class="flex-1"><p class="text-base font-semibold">Screen recording</p><p class="text-xs text-ink-3">1:29 · from Instagram</p></div></div>
       <div class="panel px-4 py-2">
         <c-read-step variant="done" label="Read the caption: no recipe"></c-read-step>
-        <c-read-step variant="now" label="Reading the screen recording"></c-read-step>
+        <c-read-step variant="now" label="Reading the text on screen"></c-read-step>
         <c-read-step variant="todo" label="Write the recipe"></c-read-step>
       </div>
+      <p class="text-center text-xs text-ink-3">Usually 10 to 20 seconds</p>
     </div>
 
     <div class="pin-bottom px-5 pb-8 pt-3 bg-page">
-      <c-button data-state="data reading" href="../review/review.html" label="Get recipe" icon="sparkles"></c-button>
+      <c-button data-state="data" href="../review/review.html" label="Get recipe" icon="sparkles"></c-button>
+      <c-button data-state="reading recording" variant="off" label="Reading…"></c-button>
       <c-button data-state="needs-recording" variant="quiet" label="Share a screen recording" icon="video"></c-button>
-      <c-button data-state="recording" href="../review/review.html" label="Get recipe" icon="sparkles"></c-button>
     </div>
   </div>
 </div>

@@ -6,13 +6,13 @@
   <title>APPNAME — CollectionChip</title>
   <script src="../../shell.js" data-view="components"></script>
   <meta name="description" content="Filters the library by collection." />
-<template><span class="inline-flex items-center h-8 px-3.5 rounded-pill bg-surface border border-line text-sm font-semibold text-ink-2 whitespace-nowrap">{label}</span></template>
-<template variant="on"><span class="inline-flex items-center h-8 px-3.5 rounded-pill bg-ink text-ink-inverse text-sm font-semibold whitespace-nowrap">{label}</span></template>
+<template><span class="inline-flex items-center gap-1.5 h-9 px-3.5 rounded-pill bg-surface border border-line text-sm font-semibold text-ink-2 whitespace-nowrap"><i data-lucide="{icon}" class="w-4 h-4 {icon?:hidden}"></i>{label}</span></template>
+<template variant="on"><span class="inline-flex items-center gap-1.5 h-9 px-3.5 rounded-pill bg-ink text-ink-inverse text-sm font-semibold whitespace-nowrap">{label}</span></template>
 </head>
 <body data-component="collection-chip" data-group="Library">
 
 <div class="cells">
-<c-collection-chip variant="on" label="All"></c-collection-chip><c-collection-chip label="Breakfast"></c-collection-chip>
+<c-collection-chip variant="on" label="All"></c-collection-chip><c-collection-chip icon="sun" label="Breakfast"></c-collection-chip>
 </div>
 
 </body>

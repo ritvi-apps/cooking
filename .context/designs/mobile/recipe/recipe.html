@@ -5,62 +5,60 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>APPNAME — Recipe</title>
   <script src="../../shell.js"></script>
-  <meta name="description" data-state="data" content="As made: 4 people as a main. Servings and main or side rescale every amount; the steps keep the creator's words." />
+  <meta name="description" data-state="data" content="As made: 4 people as a main. People and main or side rescale every amount; the steps keep the creator's words." />
   <meta name="description" data-state="side" content="Side for the same 4 people: a side is half a portion each, so every amount halves. Salt has no amount, so it stays 'to taste'." />
 </head>
 <body data-page="recipe/recipe" data-status="review" data-journeys="Cook a recipe">
 
 <div class="stage">
   <div class="phone phone--page">
-    <div class="safe-top"></div>
-    <c-top-bar back="../library/library.html" heading="">
-      <a class="w-9 h-9 grid place-items-center rounded-pill text-ink-2" aria-label="Share"><i data-lucide="share-2" class="w-5 h-5"></i></a>
-    </c-top-bar>
+    <c-hero kind="spice" icon="flame" back="../library/library.html" creator="Andy Cooks" platform="TikTok"></c-hero>
 
     <div class="px-5 pb-8">
-      <p class="text-2xl font-extrabold tracking-tight font-extrabold tracking-tight">Corn ribs</p>
-      <a class="inline-flex items-center gap-1.5 text-sm text-ink-2 mt-1 no-underline"><i data-lucide="external-link" class="w-3.5 h-3.5"></i>Andy Cooks · TikTok</a>
+      <p class="text-2xl font-extrabold tracking-tight mt-4">Corn ribs</p>
+      <div class="flex flex-wrap gap-2 mt-3">
+        <c-fact-chip icon="list-checks" label="6 ingredients"></c-fact-chip>
+        <c-fact-chip icon="timer" label="Roast 20–25 min"></c-fact-chip>
+        <c-fact-chip icon="thermometer" label="200°C"></c-fact-chip>
+      </div>
 
-      <div class="panel p-3.5 mt-4 flex flex-col gap-3">
+      <div class="panel p-4 mt-4 flex flex-col gap-3.5">
         <div class="flex items-center justify-between">
-          <p class="text-base font-semibold">For</p>
+          <div class="flex items-center gap-3"><span class="puck bg-brand-50 text-brand-600"><i data-lucide="users"></i></span><p class="text-base font-bold">Cooking for</p></div>
           <c-stepper value="4" unit="people"></c-stepper>
         </div>
-        <div class="flex items-center justify-between">
-          <p class="text-base font-semibold">Served as</p>
-          <c-course-switch data-state="data" variant="main"></c-course-switch>
-          <c-course-switch data-state="side" variant="side"></c-course-switch>
-        </div>
-        <p data-state="side" class="text-xs text-ink-3">Side: half a portion each, so half the amounts.</p>
+        <c-course-switch data-state="data" variant="main"></c-course-switch>
+        <c-course-switch data-state="side" variant="side"></c-course-switch>
+        <p data-state="side" class="flex items-center gap-1.5 text-xs text-ink-2"><i data-lucide="info" class="w-3.5 h-3.5"></i>As a side: half a portion each, so half the amounts.</p>
       </div>
 
-      <p class="text-label uppercase text-ink-3 mt-5">Ingredients</p>
-      <div class="panel px-3 mt-2">
+      <c-section-label label="Ingredients" aside="For 4 people" class="block mt-6"></c-section-label>
+      <div class="panel px-4 mt-2">
         <div data-state="data">
-          <c-ingredient-row amount="4" name="corn on the cob"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
-          <c-ingredient-row amount="2 tbsp" name="olive oil"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
-          <c-ingredient-row state="no-amount" name="salt, to taste"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
-          <c-ingredient-row amount="1 tbsp" name="wattleseed"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
-          <c-ingredient-row amount="1 tsp" name="mountain pepper"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
-          <c-ingredient-row amount="1 tsp" name="lemon myrtle"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row kind="grain" icon="wheat" amount="4" name="Corn on the cob"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row kind="liquid" icon="droplet" amount="2 tbsp" name="Olive oil"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row state="no-amount" kind="spice" icon="sparkles" amount="to taste" name="Salt"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row kind="spice" icon="bean" amount="1 tbsp" name="Wattleseed"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row kind="spice" icon="flame" amount="1 tsp" name="Mountain pepper"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row kind="herb" icon="leaf" amount="1 tsp" name="Lemon myrtle"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
         </div>
         <div data-state="side">
-          <c-ingredient-row amount="2" name="corn on the cob"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
-          <c-ingredient-row amount="1 tbsp" name="olive oil"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
-          <c-ingredient-row state="no-amount" name="salt, to taste"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
-          <c-ingredient-row amount="½ tbsp" name="wattleseed"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
-          <c-ingredient-row amount="½ tsp" name="mountain pepper"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
-          <c-ingredient-row amount="½ tsp" name="lemon myrtle"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row kind="grain" icon="wheat" amount="2" name="Corn on the cob"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row kind="liquid" icon="droplet" amount="1 tbsp" name="Olive oil"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row state="no-amount" kind="spice" icon="sparkles" amount="to taste" name="Salt"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row kind="spice" icon="bean" amount="½ tbsp" name="Wattleseed"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row kind="spice" icon="flame" amount="½ tsp" name="Mountain pepper"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row kind="herb" icon="leaf" amount="½ tsp" name="Lemon myrtle"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
         </div>
       </div>
 
-      <p class="text-label uppercase text-ink-3 mt-5">Steps</p>
-      <div class="panel px-3 mt-2">
-          <c-step-row n="1" text="Preheat your oven to 200°C (392°F)."></c-step-row>
-          <c-step-row n="2" text="Cut the corn into quarters (be careful, as the cobs are hard to cut through)."></c-step-row>
-          <c-step-row n="3" text="Place the corn quarters into a bowl with the olive oil, salt, and spices (or any spices you wish)."></c-step-row>
-          <c-step-row n="4" text="Toss well and place them onto an oiled tray."></c-step-row>
-          <c-step-row n="5" text="Roast in the oven for 20-25 minutes."></c-step-row>
+      <c-section-label label="Steps" aside="Andy Cooks' words" class="block mt-6"></c-section-label>
+      <div class="panel px-4 mt-2">
+        <c-step-row n="1" text="Preheat your oven to 200°C (392°F)."></c-step-row>
+        <c-step-row n="2" text="Cut the corn into quarters (be careful, as the cobs are hard to cut through)."></c-step-row>
+        <c-step-row n="3" text="Place the corn quarters into a bowl with the olive oil, salt, and spices (or any spices you wish)."></c-step-row>
+        <c-step-row n="4" text="Toss well and place them onto an oiled tray."></c-step-row>
+        <c-step-row n="5" text="Roast in the oven for 20-25 minutes."></c-step-row>
       </div>
     </div>
   </div>

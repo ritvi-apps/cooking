@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>APPNAME — StepRow</title>
   <script src="../../shell.js" data-view="components"></script>
-  <meta name="description" content="One step, numbered." />
-<template><div class="flex gap-3 py-2.5"><span class="w-6 h-6 flex-none rounded-pill bg-brand-50 text-brand-700 text-xs font-bold grid place-items-center">{n}</span><p class="text-base flex-1">{text}</p></div></template>
+  <meta name="description" content="One step, numbered, in the creator's words." />
+<template><div class="flex gap-3 py-3 border-b border-line last:border-0"><span class="w-7 h-7 flex-none rounded-pill bg-brand-600 text-ink-inverse text-sm font-bold grid place-items-center">{n}</span><p class="text-base flex-1 pt-0.5">{text}</p></div></template>
 </head>
 <body data-component="step-row" data-group="Recipe">
 
 <div class="cells">
-<div class="w-[340px] bg-surface px-3"><c-step-row n="1" text="Preheat your oven to 200°C (392°F)."></c-step-row></div>
+<div class="w-[350px] bg-surface px-4 rounded-lg"><c-step-row n="1" text="Preheat your oven to 200°C (392°F)."></c-step-row></div>
 </div>
 
 </body>

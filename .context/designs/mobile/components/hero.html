@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — Hero</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="The top of a recipe: its dish tint and mark, with back and share over it. No photo is taken from the post." />
+<template><div class="hero flex-none h-[230px] bg-ing-{kind}-bg text-ing-{kind}-fg"><a href="{back}" data-link="back" class="hero-btn left-4" aria-label="Back"><i data-lucide="chevron-left"></i></a><a class="hero-btn right-4" aria-label="Share"><i data-lucide="share-2"></i></a><span class="w-24 h-24 rounded-pill bg-surface grid place-items-center shadow"><i data-lucide="{icon}" class="w-12 h-12"></i></span><span class="absolute left-4 bottom-3 inline-flex items-center gap-1.5 h-7 px-2.5 rounded-pill bg-surface text-xs font-semibold text-ink"><i data-lucide="play" class="w-3.5 h-3.5"></i>{creator} · {platform}</span></div></template>
+</head>
+<body data-component="hero" data-group="Media">
+
+<div class="cells">
+<div class="w-[390px]"><c-hero kind="spice" icon="flame" back="#" creator="Andy Cooks" platform="TikTok"></c-hero></div>
+</div>
+
+</body>
+</html>

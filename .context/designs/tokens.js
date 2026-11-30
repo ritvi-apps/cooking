@@ -86,6 +86,10 @@
         "700": {
           "$type": "color",
           "$value": "#8a5d05"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#b27a0c"
         }
       },
       "green": {
@@ -142,6 +146,66 @@
         "700": {
           "$type": "color",
           "$value": "#9c2b2b"
+        }
+      },
+      "sand": {
+        "50": {
+          "$type": "color",
+          "$value": "#f8f1e4"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#9a7330"
+        }
+      },
+      "orange": {
+        "50": {
+          "$type": "color",
+          "$value": "#fdeee0"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#c2621b"
+        }
+      },
+      "leaf": {
+        "50": {
+          "$type": "color",
+          "$value": "#ecf5e6"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#4b8a2e"
+        }
+      },
+      "pink": {
+        "50": {
+          "$type": "color",
+          "$value": "#fcecf2"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#b8406e"
+        }
+      },
+      "brown": {
+        "50": {
+          "$type": "color",
+          "$value": "#f3ebe4"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#7a5136"
+        }
+      },
+      "sky": {
+        "50": {
+          "$type": "color",
+          "$value": "#e8f4f8"
+        },
+        "600": {
+          "$type": "color",
+          "$value": "#2f7f9e"
         }
       }
     },
@@ -299,6 +363,99 @@
         "line": {
           "$type": "color",
           "$value": "{color.palette.amber.400}"
+        }
+      }
+    },
+    "ing": {
+      "$description": "The tint behind an ingredient's or dish's icon tile, by kind. Decoration that helps scanning; carries no status.",
+      "grain": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.palette.sand.50}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.palette.sand.600}"
+        }
+      },
+      "veg": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.palette.leaf.50}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.palette.leaf.600}"
+        }
+      },
+      "herb": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.palette.green.50}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.palette.green.700}"
+        }
+      },
+      "spice": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.palette.orange.50}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.palette.orange.600}"
+        }
+      },
+      "liquid": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.palette.sky.50}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.palette.sky.600}"
+        }
+      },
+      "dairy": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.palette.blue.50}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.palette.blue.700}"
+        }
+      },
+      "nut": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.palette.brown.50}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.palette.brown.600}"
+        }
+      },
+      "sweet": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.palette.pink.50}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.palette.pink.600}"
+        }
+      },
+      "fruit": {
+        "bg": {
+          "$type": "color",
+          "$value": "{color.palette.amber.50}"
+        },
+        "fg": {
+          "$type": "color",
+          "$value": "{color.palette.amber.600}"
         }
       }
     }

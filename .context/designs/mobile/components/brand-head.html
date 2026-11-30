@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — BrandHead</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="The top of a home screen: the mark, a small line of context, the screen's name." />
+<template><div class="flex items-center gap-3 px-5 pt-2 pb-3"><span class="w-10 h-10 rounded bg-brand-600 text-ink-inverse grid place-items-center shadow-fab"><i data-lucide="chef-hat" class="w-5 h-5"></i></span><div class="flex-1 min-w-0"><p class="text-label uppercase text-ink-3">{eyebrow}</p><p class="text-2xl font-extrabold tracking-tight">{heading}</p></div><slot></slot></div></template>
+</head>
+<body data-component="brand-head" data-group="Navigation">
+
+<div class="cells">
+<div class="w-[390px] bg-page"><c-brand-head eyebrow="5 saved" heading="Recipes"></c-brand-head></div>
+</div>
+
+</body>
+</html>

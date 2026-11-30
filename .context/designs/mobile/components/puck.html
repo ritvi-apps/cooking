@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — Puck</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="A tinted icon tile. The tint is the kind of ingredient or dish (tokens: ing), there only to help the eye scan." />
+<template><span class="puck {lg?puck--lg:} bg-ing-{kind}-bg text-ing-{kind}-fg"><i data-lucide="{icon}"></i></span></template>
+</head>
+<body data-component="puck" data-group="Media">
+
+<div class="cells">
+<c-puck kind="grain" icon="wheat"></c-puck><c-puck kind="veg" icon="carrot"></c-puck><c-puck kind="herb" icon="leaf"></c-puck><c-puck kind="spice" icon="flame"></c-puck><c-puck kind="liquid" icon="droplet"></c-puck><c-puck kind="dairy" icon="milk"></c-puck><c-puck kind="nut" icon="nut"></c-puck><c-puck kind="sweet" icon="candy"></c-puck><c-puck kind="fruit" icon="citrus"></c-puck><c-puck kind="spice" icon="soup" lg></c-puck>
+</div>
+
+</body>
+</html>

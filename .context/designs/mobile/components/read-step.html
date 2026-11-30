@@ -6,14 +6,14 @@
   <title>APPNAME — ReadStep</title>
   <script src="../../shell.js" data-view="components"></script>
   <meta name="description" content="One stage of reading a post: done, now or waiting." />
-<template variant="done"><div class="flex items-center gap-3 py-2"><span class="read-dot bg-success text-ink-inverse"><i data-lucide="check" class="w-3.5 h-3.5"></i></span><span class="text-base">{label}</span></div></template>
-<template variant="now"><div class="flex items-center gap-3 py-2"><span class="read-dot border-2 border-brand-500"><i data-lucide="loader" class="w-3.5 h-3.5 text-brand-600"></i></span><span class="text-base font-semibold">{label}</span></div></template>
-<template variant="todo"><div class="flex items-center gap-3 py-2"><span class="read-dot border-2 border-line-strong"></span><span class="text-base text-ink-3">{label}</span></div></template>
+<template variant="done"><div class="flex items-center gap-3 py-2"><span class="w-6 h-6 rounded-pill bg-success text-ink-inverse grid place-items-center"><i data-lucide="check" class="w-3.5 h-3.5"></i></span><span class="text-base">{label}</span></div></template>
+<template variant="now"><div class="flex items-center gap-3 py-2"><span class="w-6 h-6 grid place-items-center text-brand-600"><i data-lucide="loader-circle" class="w-5 h-5 spin"></i></span><span class="text-base font-bold">{label}</span></div></template>
+<template variant="todo"><div class="flex items-center gap-3 py-2"><span class="w-6 h-6 rounded-pill border-2 border-line-strong"></span><span class="text-base text-ink-3">{label}</span></div></template>
 </head>
 <body data-component="read-step" data-group="Import">
 
 <div class="cells">
-<div class="w-[300px]"><c-read-step variant="done" label="Read the caption"></c-read-step><c-read-step variant="now" label="Reading the screen"></c-read-step><c-read-step variant="todo" label="Write the recipe"></c-read-step></div>
+<div class="w-[300px]"><c-read-step variant="done" label="Read the caption"></c-read-step><c-read-step variant="now" label="Watching the video"></c-read-step><c-read-step variant="todo" label="Write the recipe"></c-read-step></div>
 </div>
 
 </body>
