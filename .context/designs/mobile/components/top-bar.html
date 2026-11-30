@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — TopBar</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="The back button sits in the top bar, never in a footer." />
+<template><div class="flex items-center gap-2 px-4 h-12"><a href="{back}" data-link="back" class="w-9 h-9 -ml-2 grid place-items-center rounded-pill text-ink" aria-label="Back"><i data-lucide="chevron-left" class="w-6 h-6"></i></a><p class="flex-1 text-lg font-semibold font-semibold truncate">{heading}</p><slot></slot></div></template>
+<template variant="root"><div class="flex items-center gap-2 px-5 h-12"><p class="flex-1 text-2xl font-extrabold tracking-tight font-extrabold tracking-tight font-extrabold tracking-tight">{heading}</p><slot></slot></div></template>
+</head>
+<body data-component="top-bar" data-group="Navigation">
+
+<div class="cells">
+<div class="w-[390px] bg-page"><c-top-bar back="#" heading="Review recipe"></c-top-bar></div>
+  <div class="w-[390px] bg-page"><c-top-bar variant="root" heading="Recipes"></c-top-bar></div>
+</div>
+
+</body>
+</html>

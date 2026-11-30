@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — Button</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="One primary action per screen." />
+<template><a class="flex items-center justify-center gap-2 h-12 px-5 rounded-pill bg-brand-600 text-ink-inverse font-bold text-base no-underline shadow-fab"><i data-lucide="{icon}" class="w-5 h-5 {icon?:hidden}"></i>{label}</a></template>
+<template variant="quiet"><a class="flex items-center justify-center gap-2 h-12 px-5 rounded-pill bg-surface border border-line-strong text-ink font-semibold text-base no-underline"><i data-lucide="{icon}" class="w-5 h-5 {icon?:hidden}"></i>{label}</a></template>
+</head>
+<body data-component="button" data-group="Actions">
+
+<div class="cells">
+<c-button label="Approve and save" icon="check" class="w-[300px]"></c-button>
+  <c-button variant="quiet" label="Share a screen recording" icon="video" class="w-[300px]"></c-button>
+</div>
+
+</body>
+</html>

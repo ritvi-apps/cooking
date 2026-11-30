@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — IngredientRow</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="An amount the post never gave stays empty, never invented. A seen-only ingredient waits for the cook's yes." />
+<template><div class="ing-row"><span class="ing-amount text-sm">{amount}</span><span class="flex-1 text-base">{name}</span><slot></slot></div></template>
+<template state="no-amount"><div class="ing-row"><span class="ing-amount text-xs text-ink-3 font-medium">no amount</span><span class="flex-1 text-base">{name}</span><slot></slot></div></template>
+<template state="check"><div class="ing-row ing-row--check"><span class="ing-amount text-xs text-src-guessed font-medium">{amount}</span><span class="flex-1"><span class="block text-base">{name}</span><span class="block mt-1"><slot></slot></span></span><span class="flex gap-1.5"><a class="w-8 h-8 grid place-items-center rounded-pill bg-surface border border-line text-danger" aria-label="Remove"><i data-lucide="x" class="w-4 h-4"></i></a><a class="w-8 h-8 grid place-items-center rounded-pill bg-success text-ink-inverse" aria-label="Keep"><i data-lucide="check" class="w-4 h-4"></i></a></span></div></template>
+</head>
+<body data-component="ingredient-row" data-group="Recipe">
+
+<div class="cells">
+<div class="w-[340px] px-3 bg-surface"><c-ingredient-row amount="1 cup" name="pohe"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row><c-ingredient-row state="no-amount" name="turmeric"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row><c-ingredient-row state="check" amount="no amount" name="water, for rinsing"><c-source-tag variant="guessed"></c-source-tag></c-ingredient-row></div>
+</div>
+
+</body>
+</html>

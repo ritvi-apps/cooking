@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — Recipes</title>
+  <script src="../../shell.js"></script>
+  <meta name="description" data-state="data" content="Every recipe here was checked and approved by the cook. Each card names the creator and platform it came from." />
+  <meta name="description" data-state="empty" content="First open. The one job is to get the first recipe in; sharing from Instagram or TikTok is the fastest way." />
+</head>
+<body data-page="library/library" data-status="review" data-journeys="Save a recipe, Cook a recipe">
+
+<div class="stage">
+  <div class="phone phone--page">
+    <div class="safe-top"></div>
+    <c-top-bar variant="root" heading="Recipes">
+      <a class="w-9 h-9 grid place-items-center rounded-pill text-ink-2" aria-label="Search"><i data-lucide="search" class="w-5 h-5"></i></a>
+    </c-top-bar>
+
+    <div data-state="data">
+      <div class="flex gap-2 px-5 mt-1 overflow-x-auto no-scrollbar">
+        <c-collection-chip variant="on" label="All 5"></c-collection-chip>
+        <c-collection-chip label="Breakfast"></c-collection-chip>
+        <c-collection-chip label="Soups"></c-collection-chip>
+        <c-collection-chip label="Snacks"></c-collection-chip>
+      </div>
+      <div class="flex flex-col gap-2.5 px-5 mt-4 pb-6">
+        <c-recipe-card href="../recipe/recipe.html" icon="flame" heading="Corn ribs" creator="Andy Cooks" platform="TikTok" meta="6 ingredients · from the caption"></c-recipe-card>
+        <c-recipe-card icon="soup" heading="Jowar soup" creator="Hebbars Kitchen" platform="Instagram" meta="14 ingredients · from a screen recording"></c-recipe-card>
+        <c-recipe-card icon="cookie" heading="Eggless chocolate wafer rolls" creator="Neha Deepak Shah" platform="Instagram" meta="9 ingredients · from the caption"></c-recipe-card>
+        <c-recipe-card icon="utensils" heading="Kande pohe" creator="Food and Frolic" platform="YouTube" meta="16 ingredients · caption and video"></c-recipe-card>
+        <c-recipe-card icon="cooking-pot" heading="Paneer butter masala" creator="Hebbars Kitchen" platform="YouTube" meta="22 ingredients · from on-screen text"></c-recipe-card>
+      </div>
+    </div>
+
+    <div data-state="empty" class="flex-1 flex flex-col items-center justify-center text-center px-10">
+      <span class="w-16 h-16 rounded-xl bg-brand-50 text-brand-600 grid place-items-center"><i data-lucide="book-open" class="w-8 h-8"></i></span>
+      <p class="text-xl font-bold mt-4">No recipes yet</p>
+      <p class="text-base text-ink-2 mt-2">In Instagram, TikTok or YouTube, tap Share on a recipe post and pick APPNAME.</p>
+      <c-button href="../import/add.html" label="Add a recipe" icon="plus" class="mt-6 w-full"></c-button>
+    </div>
+
+    <div class="pin-bottom">
+      <c-tab-bar variant="library" library="library.html" add="../import/add.html"></c-tab-bar>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

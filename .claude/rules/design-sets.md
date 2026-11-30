@@ -16,7 +16,7 @@ diff against them before calling design work done.
   tokens.js     every colour, type style, space, radius and shadow (W3C tokens)
   shell.js      the one link to the viewer shell; never edited
   assets/       source art
-  web/
+  mobile/
     index.html            the journey
     styles/<group>.html   icons, colors, typography, spacing, radius, shadows
     components/<id>.html  definition in <head>, board in <body>
@@ -60,5 +60,6 @@ diff against them before calling design work done.
 ## The set is the spec
 
 There is no app, so the design set is the spec. Never invent a recipe, an
-ingredient or a claim: a recipe is added only after it was cooked
-(`.context/wiki/concepts/growth-rule.md`).
+ingredient, an amount or a claim: use recipes a real test extracted
+(`.context/raw/2026-11-30-video-recipe-market/accuracy/`), and credit the
+creator and platform.

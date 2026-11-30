@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — Notice</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="Says plainly why the app needs something more from the cook." />
+<template><div class="panel flex gap-3 p-3.5"><i data-lucide="{icon}" class="w-5 h-5 flex-none text-brand-600 mt-0.5"></i><div class="flex-1"><p class="text-base font-semibold">{heading}</p><p class="text-sm text-ink-2 mt-0.5">{text}</p></div></div></template>
+</head>
+<body data-component="notice" data-group="Feedback">
+
+<div class="cells">
+<c-notice icon="video" heading="The recipe is only on screen" text="The caption has no ingredients. Share a screen recording of the reel and we read it from there." class="w-[340px]"></c-notice>
+</div>
+
+</body>
+</html>

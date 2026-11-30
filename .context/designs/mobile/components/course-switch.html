@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — CourseSwitch</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="Main or side. A side is half a portion per person, so the same people need half the amounts." />
+<template variant="main"><div class="seg w-[170px]"><span class="is-on">Main</span><span>Side</span></div></template>
+<template variant="side"><div class="seg w-[170px]"><span>Main</span><span class="is-on">Side</span></div></template>
+</head>
+<body data-component="course-switch" data-group="Recipe">
+
+<div class="cells">
+<c-course-switch variant="main"></c-course-switch><c-course-switch variant="side"></c-course-switch>
+</div>
+
+</body>
+</html>
