@@ -31,3 +31,17 @@ Prompt asked for: is_recipe, servings, ingredients with amount, unit and a sourc
 - Instagram and TikTok video (music-only reel 4 is the hard case). No sanctioned access.
 - Competitors on the same links: Deglaze and ReciMe need sign-in.
 - Five videos is a small sample. It shows the kind of errors, not an error rate.
+
+## Screen recording test: video 4, jowar soup (run 2026-11-30, same day)
+Method: the reel played in Chrome (signed out) and was recorded from the page's own player (`captureStream`, 89 s, 26 MB webm), as a user's screen recording would be. Sent to Gemini through the File API, then deleted there. The recording is not kept in the repo. Outputs: `runs/v4-recording-*.json`.
+
+| Model | Result | Time |
+|---|---|---|
+| gemini-3.5-flash-lite | recipe; 14 ingredients, 13 with amounts, all tagged on_screen; 10 steps | 10 s |
+| gemini-3.8-flash | the same 14 ingredients and amounts; 8 steps | 18 s |
+
+Ingredients both gave: 3 tbsp jowar flour, 1 cup water, 2 tsp oil, 1 inch ginger, 3 cloves garlic, 2 green chilli, ½ onion, ½ capsicum, ½ carrot, 3 tbsp sweet corn, 4 cup water, 1 tsp salt, 2 tbsp coriander, ½ lemon juice.
+
+Checked by eye on 3 frames: "WATER - 1 cup" on screen at 0:16 (matches); onion and green chilli in the pan at 0:40 (match); "JOWAR MIXTURE" at 1:02. Not every frame checked.
+
+What it shows: a music-only reel whose caption links to a different recipe becomes a full recipe from a screen recording, and two models agree on every item. The caption alone gave nothing (both models said "not a recipe"). This is the case screen recordings are for.

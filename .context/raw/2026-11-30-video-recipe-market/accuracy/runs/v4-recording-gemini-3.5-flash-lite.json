@@ -1,0 +1,125 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "mode": "screen-recording",
+ "seconds": 10.3,
+ "usage": {
+  "promptTokenCount": 8089,
+  "candidatesTokenCount": 516,
+  "totalTokenCount": 8605,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7916
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 173
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "result": {
+  "is_recipe": true,
+  "title": "JOWAR SOUP",
+  "servings": null,
+  "ingredients": [
+   {
+    "amount": "3",
+    "unit": "tbsp",
+    "name": "JOWAR FLOUR",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "cup",
+    "name": "WATER",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "tsp",
+    "name": "OIL",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "inch",
+    "name": "GINGER",
+    "source": "on_screen"
+   },
+   {
+    "amount": "3",
+    "unit": "cloves",
+    "name": "GARLIC",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": null,
+    "name": "CHILLI",
+    "source": "on_screen"
+   },
+   {
+    "amount": "half",
+    "unit": null,
+    "name": "ONION",
+    "source": "on_screen"
+   },
+   {
+    "amount": "half",
+    "unit": null,
+    "name": "CAPSICUM",
+    "source": "on_screen"
+   },
+   {
+    "amount": "half",
+    "unit": null,
+    "name": "CARROT",
+    "source": "on_screen"
+   },
+   {
+    "amount": "3",
+    "unit": "tbsp",
+    "name": "SWEET CORN",
+    "source": "on_screen"
+   },
+   {
+    "amount": "4",
+    "unit": "cup",
+    "name": "WATER",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "SALT",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "tbsp",
+    "name": "CORIANDER",
+    "source": "on_screen"
+   },
+   {
+    "amount": "half",
+    "unit": null,
+    "name": "LEMON JUICE",
+    "source": "on_screen"
+   }
+  ],
+  "steps": [
+   "take 3 tbsp jowar flour",
+   "add 1 cup water and mix well",
+   "heat little oil in a pan",
+   "add ginger, garlic, and chilli, and saute",
+   "add onion and saute",
+   "add capsicum, carrot, and sweet corn and stir fry",
+   "add water and salt and mix and boil",
+   "add jowar mixture and mix well",
+   "keep boiling till it starts to thicken",
+   "add coriander and lemon juice and mix well"
+  ],
+  "notes": ""
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "model": "gemini-3.8-flash",
+ "mode": "screen-recording",
+ "seconds": 18.0,
+ "usage": {
+  "promptTokenCount": 8089,
+  "candidatesTokenCount": 866,
+  "totalTokenCount": 9540,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 173
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7916
+   }
+  ],
+  "thoughtsTokenCount": 585,
+  "serviceTier": "standard"
+ },
+ "result": {
+  "is_recipe": true,
+  "title": "Jowar Soup",
+  "servings": null,
+  "ingredients": [
+   {
+    "amount": "3",
+    "unit": "tbsp",
+    "name": "jowar flour",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "cup",
+    "name": "water (for slurry)",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "tsp",
+    "name": "oil",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "inch",
+    "name": "ginger, grated",
+    "source": "on_screen"
+   },
+   {
+    "amount": "3",
+    "unit": "cloves",
+    "name": "garlic, finely chopped",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": null,
+    "name": "green chilli, finely chopped",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/2",
+    "unit": null,
+    "name": "onion, finely chopped",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/2",
+    "unit": null,
+    "name": "capsicum, finely chopped",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/2",
+    "unit": null,
+    "name": "carrot, finely chopped",
+    "source": "on_screen"
+   },
+   {
+    "amount": "3",
+    "unit": "tbsp",
+    "name": "sweet corn",
+    "source": "on_screen"
+   },
+   {
+    "amount": "4",
+    "unit": "cup",
+    "name": "water",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "salt",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "tbsp",
+    "name": "coriander, chopped",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/2",
+    "unit": null,
+    "name": "lemon juice",
+    "source": "on_screen"
+   }
+  ],
+  "steps": [
+   "In a bowl, combine 3 tbsp jowar flour and 1 cup water. Mix well to make a smooth, lump-free mixture.",
+   "Heat 2 tsp oil in a pan. Add grated ginger, chopped garlic, and green chillies. Sauté well.",
+   "Add finely chopped onion and sauté until softened.",
+   "Add chopped capsicum, chopped carrot, and sweet corn. Stir-fry on high flame for about a minute to retain crunchiness.",
+   "Pour in 4 cups of water, add 1 tsp salt, mix well, and bring to a boil for about 2 minutes.",
+   "Stir the prepared jowar mixture again and pour it into the pan.",
+   "Mix well and keep boiling over medium flame until the soup thickens and the jowar is fully cooked.",
+   "Add chopped fresh coriander and juice of half a lemon. Mix well and serve hot."
+  ],
+  "notes": "A comforting soup recommended for cold, cough, and weight loss diets."
+ }
+}
