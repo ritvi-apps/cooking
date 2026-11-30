@@ -26,6 +26,11 @@ Market review: [video-recipe-market](../wiki/synthesis/video-recipe-market.md).
 - Home: a separate app, not AskCal (AskCal is a calorie logger and the marketing focus). Its only link to AskCal: send a recipe's calories there. hamburg only if its growth rule gains a separate "to try" list.
 - Different because: voice → text in regional languages; none of the top 4 apps offers it in its store description.
 
+## Decided in discussion (2026-11-30)
+- Input: the post's caption or description first (official APIs: TikTok oEmbed, Instagram Business Discovery, Gemini for public YouTube URLs). When the recipe is only on screen, the user shares a screen recording or screenshots. The app never downloads a video and never gives the user one.
+- Why: App Store 5.2.3 and the YouTube, TikTok and Meta terms forbid downloading; hiding it from review would risk the developer account that hosts every app. Test: `raw/2026-11-30-video-recipe-market/accuracy/results.md` (captions 30/30 ingredients; video names good, amounts weak).
+- Names "My Cookbook" and "Recipe Book" are taken (`raw/2026-11-30-video-recipe-market/screens-and-tests.md`).
+
 ## Open
 - Market: global, not India only (company rule). Rework the pricing and the "different because" line for a global market.
 - App name: not chosen. Global options: Recipe Echo, Saywhisk, Cookspoken, Reel to Meal, Hearth Notes; availability not checked.
