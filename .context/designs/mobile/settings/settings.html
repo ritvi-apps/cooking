@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — You</title>
+  <script src="../../shell.js"></script>
+  <meta name="description" data-state="data" content="Units are set once here and every recipe follows them. As the creator wrote is the default: nothing is converted until the cook asks. The example row converts a real line from a saved recipe." />
+</head>
+<body data-page="settings/settings" data-status="review" data-journeys="Cook a recipe">
+
+<div class="stage">
+  <div class="phone phone--page">
+    <div class="safe-top"></div>
+    <c-brand-head eyebrow="Settings" heading="You"></c-brand-head>
+    <div class="px-5 pb-6 flex-1">
+      <div class="panel p-4 flex items-center gap-3">
+        <span class="puck bg-ing-liquid-bg text-ing-liquid-fg"><i data-lucide="droplet"></i></span>
+        <div class="flex-1"><p class="text-xs text-ink-3">Corn ribs shows</p><p class="text-base font-bold">2 tbsp olive oil · 200°C</p></div>
+        <span class="text-xs text-ink-3">As written</span>
+      </div>
+
+      <c-section-label label="Amounts" aside="Every recipe" class="block mt-6"></c-section-label>
+      <div class="panel px-4 mt-2">
+        <c-option-row variant="on" label="As the creator wrote" sub="2 tbsp olive oil"></c-option-row>
+        <c-option-row label="Metric" sub="30 ml olive oil · grams for solids"></c-option-row>
+        <c-option-row label="US cups and ounces" sub="2 tbsp olive oil · ounces for solids"></c-option-row>
+      </div>
+
+      <c-section-label label="Temperature" class="block mt-6"></c-section-label>
+      <div class="panel px-4 mt-2">
+        <c-option-row variant="on" label="Celsius" sub="200°C"></c-option-row>
+        <c-option-row label="Fahrenheit" sub="392°F"></c-option-row>
+      </div>
+
+      <c-section-label label="Read aloud" class="block mt-6"></c-section-label>
+      <div class="panel px-4 mt-2">
+        <c-option-row variant="on" label="Slow" sub="0.75× · pauses between steps"></c-option-row>
+        <c-option-row label="Normal" sub="1×"></c-option-row>
+      </div>
+    </div>
+    <div class="pin-bottom">
+      <c-tab-bar home="../home/home.html" add="../import/add.html" you="../settings/settings.html" on-you></c-tab-bar>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

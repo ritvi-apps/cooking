@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — OverviewCell</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="One headline fact of a recipe, in a row of three." />
+<template><div class="flex flex-col items-center text-center gap-1 py-3"><i data-lucide="{icon}" class="w-5 h-5 text-brand-600"></i><p class="text-base font-bold leading-tight">{value}</p><p class="text-2xs text-ink-3">{label}</p></div></template>
+</head>
+<body data-component="overview-cell" data-group="Recipe">
+
+<div class="cells">
+<div class="w-[350px] grid grid-cols-3 panel"><c-overview-cell icon="thermometer" value="200°C" label="Oven"></c-overview-cell><c-overview-cell icon="timer" value="20–25 min" label="Roast"></c-overview-cell><c-overview-cell icon="users" value="4" label="You set"></c-overview-cell></div>
+</div>
+
+</body>
+</html>

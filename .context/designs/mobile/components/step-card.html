@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — StepCard</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="A step in the creator's words, with its details under it. While reading aloud, the current step is framed and larger." />
+<template><div class="step-card"><span class="w-8 h-8 flex-none rounded-pill bg-brand-600 text-ink-inverse text-sm font-bold grid place-items-center">{n}</span><div class="flex-1"><p class="text-base">{text}</p><div class="flex flex-wrap gap-1.5 mt-2 empty:hidden"><slot></slot></div></div></div></template>
+<template state="now"><div class="step-card step-card--now"><span class="w-8 h-8 flex-none rounded-pill bg-brand-600 text-ink-inverse text-sm font-bold grid place-items-center">{n}</span><div class="flex-1"><p class="text-label uppercase text-brand-700 flex items-center gap-1"><i data-lucide="volume-2" class="w-3.5 h-3.5"></i>Reading now</p><p class="text-lg font-semibold mt-1">{text}</p><div class="flex flex-wrap gap-1.5 mt-2 empty:hidden"><slot></slot></div></div></div></template>
+<template state="done"><div class="step-card opacity-50"><span class="w-8 h-8 flex-none rounded-pill bg-success text-ink-inverse grid place-items-center"><i data-lucide="check" class="w-4 h-4"></i></span><div class="flex-1"><p class="text-base">{text}</p></div></div></template>
+</head>
+<body data-component="step-card" data-group="Recipe">
+
+<div class="cells">
+<div class="w-[350px] bg-surface px-4 rounded-lg"><c-step-card n="1" text="Preheat your oven to 200°C (392°F)."><c-detail-chip icon="cooking-pot" label="Oven"></c-detail-chip><c-detail-chip icon="thermometer" label="200°C"></c-detail-chip></c-step-card></div>
+  <div class="w-[350px] bg-surface px-4 py-2 rounded-lg"><c-step-card state="now" n="2" text="Cut the corn into quarters (be careful, as the cobs are hard to cut through)."><c-detail-chip icon="ruler" label="Quarters"></c-detail-chip></c-step-card></div>
+</div>
+
+</body>
+</html>

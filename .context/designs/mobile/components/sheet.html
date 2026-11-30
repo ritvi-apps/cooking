@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — Sheet</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="A bottom sheet over the screen. The screen under it is dimmed and still." />
+<template><div><a href="{close}" data-link="back" class="sheet-scrim" aria-label="Close"></a><div class="sheet"><div class="sheet-grip"></div><p class="text-xl font-bold">{heading}</p><slot></slot></div></div></template>
+</head>
+<body data-component="sheet" data-group="Feedback">
+
+<div class="cells">
+<div class="relative w-[390px] h-[300px] bg-page overflow-hidden"><c-sheet close="#" heading="Share recipe"><p class="text-sm text-ink-2 mt-2">Content</p></c-sheet></div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — OptionRow</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="One choice in a list; the chosen one is ticked." />
+<template><a class="flex items-center gap-3 py-3 border-b border-line last:border-0 no-underline text-inherit"><span class="flex-1"><span class="block text-base font-semibold">{label}</span><span class="block text-xs text-ink-3 mt-0.5">{sub}</span></span><span class="radio"></span></a></template>
+<template variant="on"><a class="flex items-center gap-3 py-3 border-b border-line last:border-0 no-underline text-inherit"><span class="flex-1"><span class="block text-base font-semibold">{label}</span><span class="block text-xs text-ink-3 mt-0.5">{sub}</span></span><span class="radio radio--on"><i data-lucide="check"></i></span></a></template>
+</head>
+<body data-component="option-row" data-group="Settings">
+
+<div class="cells">
+<div class="w-[350px] bg-surface px-4 rounded-lg"><c-option-row variant="on" label="As the creator wrote" sub="2 tbsp · 200°C"></c-option-row><c-option-row label="Metric" sub="30 ml · 200°C"></c-option-row></div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — HistoryRow</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="One thing that happened: a recipe added or cooked, with the time." />
+<template variant="added"><a class="flex items-center gap-3 py-2.5 no-underline text-inherit"><span class="w-12 text-xs text-ink-3 tabular-nums">{time}</span><span class="puck bg-ing-{kind}-bg text-ing-{kind}-fg"><i data-lucide="{icon}"></i></span><span class="flex-1 min-w-0"><span class="block text-base font-semibold truncate">{heading}</span><span class="block text-xs text-ink-3"><i data-lucide="plus" class="inline w-3 h-3 -mt-0.5"></i> Added · {sub}</span></span></a></template>
+<template variant="cooked"><a class="flex items-center gap-3 py-2.5 no-underline text-inherit"><span class="w-12 text-xs text-ink-3 tabular-nums">{time}</span><span class="puck bg-ing-{kind}-bg text-ing-{kind}-fg"><i data-lucide="{icon}"></i></span><span class="flex-1 min-w-0"><span class="block text-base font-semibold truncate">{heading}</span><span class="block text-xs text-success-fg"><i data-lucide="chef-hat" class="inline w-3 h-3 -mt-0.5"></i> Cooked · {sub}</span></span></a></template>
+</head>
+<body data-component="history-row" data-group="Library">
+
+<div class="cells">
+<div class="w-[350px]"><c-history-row variant="added" time="8:10 pm" kind="liquid" icon="soup" heading="Jowar soup" sub="screen recording"></c-history-row><c-history-row variant="cooked" time="7:40 pm" kind="spice" icon="flame" heading="Corn ribs" sub="for 4, as a side"></c-history-row></div>
+</div>
+
+</body>
+</html>

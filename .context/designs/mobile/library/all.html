@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — All recipes</title>
+  <script src="../../shell.js"></script>
+  <meta name="description" data-state="data" content="Every recipe here was checked and approved by the cook. Each row names the creator and platform it came from, and how it was read." />
+</head>
+<body data-page="library/all" data-status="review" data-journeys="Save a recipe, Cook a recipe">
+
+<div class="stage">
+  <div class="phone phone--page">
+    <div class="safe-top"></div>
+    <c-top-bar back="../home/home.html" heading="All recipes">
+      <a class="w-9 h-9 grid place-items-center rounded-pill text-ink-2" aria-label="Sort"><i data-lucide="arrow-down-wide-narrow" class="w-5 h-5"></i></a>
+    </c-top-bar>
+
+    <div data-state="data" class="flex-1">
+      <div class="px-5 mt-1"><div class="panel flex items-center gap-2 px-3 h-11"><i data-lucide="search" class="w-5 h-5 text-ink-3"></i><span class="text-sm text-ink-3">Search recipes and ingredients</span></div></div>
+      <div class="flex gap-2 px-5 mt-3 overflow-x-auto no-scrollbar">
+        <c-collection-chip variant="on" label="All"></c-collection-chip>
+        <c-collection-chip icon="sun" label="Breakfast"></c-collection-chip>
+        <c-collection-chip icon="soup" label="Soups"></c-collection-chip>
+        <c-collection-chip icon="cookie" label="Snacks"></c-collection-chip>
+      </div>
+      <c-section-label label="Every recipe" aside="5 · newest first" class="block px-5 mt-5"></c-section-label>
+      <div class="px-5 pb-6">
+          <c-recipe-row href="../recipe/recipe.html" kind="spice" icon="flame" heading="Corn ribs" creator="Andy Cooks" platform="TikTok" items="6" via-icon="text" via="Caption"></c-recipe-row>
+          <c-recipe-row kind="liquid" icon="soup" heading="Jowar soup" creator="Hebbars Kitchen" platform="Instagram" items="14" via-icon="video" via="Screen recording"></c-recipe-row>
+          <c-recipe-row kind="sweet" icon="cookie" heading="Eggless chocolate wafer rolls" creator="Neha Deepak Shah" platform="Instagram" items="9" via-icon="text" via="Caption"></c-recipe-row>
+          <c-recipe-row kind="grain" icon="utensils" heading="Kande pohe" creator="Food and Frolic" platform="YouTube" items="16" via-icon="mic" via="Caption and video"></c-recipe-row>
+          <c-recipe-row kind="dairy" icon="cooking-pot" heading="Paneer butter masala" creator="Hebbars Kitchen" platform="YouTube" items="22" via-icon="scan-text" via="On-screen text"></c-recipe-row>
+      </div>
+    </div>
+
+
+  </div>
+</div>
+
+</body>
+</html>

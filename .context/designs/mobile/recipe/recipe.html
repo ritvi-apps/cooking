@@ -5,37 +5,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>APPNAME — Recipe</title>
   <script src="../../shell.js"></script>
-  <meta name="description" data-state="data" content="As made: 4 people as a main. People and main or side rescale every amount; the steps keep the creator's words." />
-  <meta name="description" data-state="side" content="Side for the same 4 people: a side is half a portion each, so every amount halves. Salt has no amount, so it stays 'to taste'." />
+  <meta name="description" data-state="data" content="Every recipe has the same shape: overview, who it is for, what you need, ingredients, steps. Step details (heat, temperature, size, time, tool) appear only when the post gives them; this post gives no flame level, so none is shown." />
+  <meta name="description" data-state="side" content="Side for the same 4 people: half a portion each, so every amount halves. Salt has no amount, so it stays to taste." />
+  <meta name="description" data-state="reading" content="Read aloud: slow speed, one step at a time; the current step is framed and larger, done steps fade. The screen stays on." />
+  <meta name="description" data-state="share" content="A share is a link, not a copy of the video: the recipe text with the creator's credit and a link to the original post. The link host is a placeholder until the name is cleared." />
 </head>
 <body data-page="recipe/recipe" data-status="review" data-journeys="Cook a recipe">
 
 <div class="stage">
   <div class="phone phone--page">
-    <c-hero kind="spice" icon="flame" back="../library/library.html" creator="Andy Cooks" platform="TikTok"></c-hero>
+    <c-hero kind="spice" icon="flame" back="../home/home.html" creator="Andy Cooks" platform="TikTok"></c-hero>
 
-    <div class="px-5 pb-8">
-      <p class="text-2xl font-extrabold tracking-tight mt-4">Corn ribs</p>
-      <div class="flex flex-wrap gap-2 mt-3">
-        <c-fact-chip icon="list-checks" label="6 ingredients"></c-fact-chip>
-        <c-fact-chip icon="timer" label="Roast 20–25 min"></c-fact-chip>
-        <c-fact-chip icon="thermometer" label="200°C"></c-fact-chip>
+    <div class="px-5 pb-28">
+      <div class="flex items-start justify-between gap-3 mt-4">
+        <p class="text-2xl font-extrabold tracking-tight">Corn ribs</p>
+        <a class="w-10 h-10 flex-none grid place-items-center rounded-pill bg-brand-50 text-brand-600" aria-label="Favourite"><i data-lucide="heart" class="w-5 h-5 fill-current"></i></a>
       </div>
 
-      <div class="panel p-4 mt-4 flex flex-col gap-3.5">
+      <div class="grid grid-cols-3 panel mt-3 divide-x divide-line">
+        <c-overview-cell icon="thermometer" value="200°C" label="Oven"></c-overview-cell>
+        <c-overview-cell icon="timer" value="20–25 min" label="Roast"></c-overview-cell>
+        <c-overview-cell icon="list-checks" value="5" label="Steps"></c-overview-cell>
+      </div>
+
+      <div class="panel p-4 mt-3 flex flex-col gap-3.5">
         <div class="flex items-center justify-between">
-          <div class="flex items-center gap-3"><span class="puck bg-brand-50 text-brand-600"><i data-lucide="users"></i></span><p class="text-base font-bold">Cooking for</p></div>
+          <div class="flex items-center gap-3"><span class="puck bg-brand-50 text-brand-600"><i data-lucide="users"></i></span><div><p class="text-base font-bold">Cooking for</p><p class="text-2xs text-ink-3">The post does not say; you set 4</p></div></div>
           <c-stepper value="4" unit="people"></c-stepper>
         </div>
-        <c-course-switch data-state="data" variant="main"></c-course-switch>
+        <c-course-switch data-state="data reading share" variant="main"></c-course-switch>
         <c-course-switch data-state="side" variant="side"></c-course-switch>
         <p data-state="side" class="flex items-center gap-1.5 text-xs text-ink-2"><i data-lucide="info" class="w-3.5 h-3.5"></i>As a side: half a portion each, so half the amounts.</p>
+        <a href="../settings/settings.html" data-link="side" class="flex items-center gap-1.5 text-xs text-ink-3 no-underline"><i data-lucide="scale" class="w-3.5 h-3.5"></i>Amounts as the creator wrote · change in Settings</a>
+      </div>
+
+      <c-section-label label="You need" aside="From the steps" class="block mt-6"></c-section-label>
+      <div class="flex flex-wrap gap-2 mt-2">
+        <c-fact-chip icon="cooking-pot" label="Oven"></c-fact-chip>
+        <c-fact-chip icon="cooking-pot" label="Bowl"></c-fact-chip>
+        <c-fact-chip icon="cooking-pot" label="Oiled tray"></c-fact-chip>
       </div>
 
       <c-section-label label="Ingredients" aside="For 4 people" class="block mt-6"></c-section-label>
       <div class="panel px-4 mt-2">
-        <div data-state="data">
-          <c-ingredient-row kind="grain" icon="wheat" amount="4" name="Corn on the cob"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+        <div data-state="data reading share">
+          <c-ingredient-row kind="grain" icon="wheat" amount="4" name="Corn on the cob"><c-source-tag variant="caption"></c-source-tag><span class="text-xs text-ink-2 ml-1.5">cut into quarters</span></c-ingredient-row>
           <c-ingredient-row kind="liquid" icon="droplet" amount="2 tbsp" name="Olive oil"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
           <c-ingredient-row state="no-amount" kind="spice" icon="sparkles" amount="to taste" name="Salt"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
           <c-ingredient-row kind="spice" icon="bean" amount="1 tbsp" name="Wattleseed"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
@@ -43,7 +57,7 @@
           <c-ingredient-row kind="herb" icon="leaf" amount="1 tsp" name="Lemon myrtle"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
         </div>
         <div data-state="side">
-          <c-ingredient-row kind="grain" icon="wheat" amount="2" name="Corn on the cob"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
+          <c-ingredient-row kind="grain" icon="wheat" amount="2" name="Corn on the cob"><c-source-tag variant="caption"></c-source-tag><span class="text-xs text-ink-2 ml-1.5">cut into quarters</span></c-ingredient-row>
           <c-ingredient-row kind="liquid" icon="droplet" amount="1 tbsp" name="Olive oil"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
           <c-ingredient-row state="no-amount" kind="spice" icon="sparkles" amount="to taste" name="Salt"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
           <c-ingredient-row kind="spice" icon="bean" amount="½ tbsp" name="Wattleseed"><c-source-tag variant="caption"></c-source-tag></c-ingredient-row>
@@ -54,13 +68,41 @@
 
       <c-section-label label="Steps" aside="Andy Cooks' words" class="block mt-6"></c-section-label>
       <div class="panel px-4 mt-2">
-        <c-step-row n="1" text="Preheat your oven to 200°C (392°F)."></c-step-row>
-        <c-step-row n="2" text="Cut the corn into quarters (be careful, as the cobs are hard to cut through)."></c-step-row>
-        <c-step-row n="3" text="Place the corn quarters into a bowl with the olive oil, salt, and spices (or any spices you wish)."></c-step-row>
-        <c-step-row n="4" text="Toss well and place them onto an oiled tray."></c-step-row>
-        <c-step-row n="5" text="Roast in the oven for 20-25 minutes."></c-step-row>
+        <div data-state="data side share">
+          <c-step-card n="1" text="Preheat your oven to 200°C (392°F)."><c-detail-chip icon="cooking-pot" label="Oven"></c-detail-chip><c-detail-chip icon="thermometer" label="200°C"></c-detail-chip></c-step-card>
+          <c-step-card n="2" text="Cut the corn into quarters (be careful, as the cobs are hard to cut through)."><c-detail-chip icon="ruler" label="Quarters"></c-detail-chip><c-detail-chip icon="triangle-alert" label="Cobs are hard"></c-detail-chip></c-step-card>
+          <c-step-card n="3" text="Place the corn quarters into a bowl with the olive oil, salt, and spices (or any spices you wish)."><c-detail-chip icon="cooking-pot" label="Bowl"></c-detail-chip></c-step-card>
+          <c-step-card n="4" text="Toss well and place them onto an oiled tray."><c-detail-chip icon="cooking-pot" label="Oiled tray"></c-detail-chip></c-step-card>
+          <c-step-card n="5" text="Roast in the oven for 20-25 minutes."><c-detail-chip icon="timer" label="20–25 min"></c-detail-chip><c-detail-chip icon="thermometer" label="200°C"></c-detail-chip></c-step-card>
+        </div>
+        <div data-state="reading">
+          <c-step-card state="done" n="1" text="Preheat your oven to 200°C (392°F)."></c-step-card>
+          <c-step-card state="now" n="2" text="Cut the corn into quarters (be careful, as the cobs are hard to cut through)."><c-detail-chip icon="ruler" label="Quarters"></c-detail-chip><c-detail-chip icon="triangle-alert" label="Cobs are hard"></c-detail-chip></c-step-card>
+          <c-step-card n="3" text="Place the corn quarters into a bowl with the olive oil, salt, and spices (or any spices you wish)."><c-detail-chip icon="cooking-pot" label="Bowl"></c-detail-chip></c-step-card>
+          <c-step-card n="4" text="Toss well and place them onto an oiled tray."><c-detail-chip icon="cooking-pot" label="Oiled tray"></c-detail-chip></c-step-card>
+          <c-step-card n="5" text="Roast in the oven for 20-25 minutes."><c-detail-chip icon="timer" label="20–25 min"></c-detail-chip><c-detail-chip icon="thermometer" label="200°C"></c-detail-chip></c-step-card>
+        </div>
       </div>
+
+      <a class="flex items-center gap-2 mt-4 text-sm text-ink-2 no-underline"><i data-lucide="external-link" class="w-4 h-4"></i>Watch the original on TikTok</a>
     </div>
+
+    <div data-state="data side" class="pin-bottom flex justify-end px-5 pb-6 pointer-events-none"><c-play-fab></c-play-fab></div>
+    <div data-state="reading" class="pin-bottom"><c-player-bar n="2" of="5" speed="0.75×"></c-player-bar></div>
+
+    <c-sheet data-state="share" close="recipe.html" heading="Share recipe">
+      <div class="panel flex items-center gap-3 p-3 mt-4">
+        <c-puck kind="spice" icon="flame"></c-puck>
+        <div class="flex-1 min-w-0"><p class="text-base font-bold">Corn ribs</p><p class="text-xs text-ink-3 truncate">appname.link/r/corn-ribs</p></div>
+      </div>
+      <p class="text-xs text-ink-2 mt-2">Opens in the app, or in any browser. Credits Andy Cooks and links the original post.</p>
+      <div class="flex justify-between mt-5">
+        <c-share-option icon="copy" label="Copy link"></c-share-option>
+        <c-share-option icon="message-circle" label="Messages"></c-share-option>
+        <c-share-option icon="mail" label="Email"></c-share-option>
+        <c-share-option icon="qr-code" label="QR code"></c-share-option>
+      </div>
+    </c-sheet>
   </div>
 </div>
 

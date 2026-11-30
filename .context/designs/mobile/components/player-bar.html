@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — PlayerBar</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="While reading aloud: where it is, pause, back and forward a step, and the speed." />
+<template><div class="flex items-center gap-3 px-5 pt-3 pb-8 bg-ink text-ink-inverse"><div class="flex-1"><p class="text-label uppercase opacity-70">Step {n} of {of}</p><p class="text-sm font-semibold">{speed} speed</p></div><a class="w-10 h-10 grid place-items-center rounded-pill" aria-label="Back a step"><i data-lucide="skip-back" class="w-5 h-5"></i></a><a class="w-14 h-14 grid place-items-center rounded-pill bg-brand-600" aria-label="Pause"><i data-lucide="pause" class="w-6 h-6"></i></a><a class="w-10 h-10 grid place-items-center rounded-pill" aria-label="Next step"><i data-lucide="skip-forward" class="w-5 h-5"></i></a></div></template>
+</head>
+<body data-component="player-bar" data-group="Actions">
+
+<div class="cells">
+<div class="w-[390px]"><c-player-bar n="2" of="5" speed="0.75×"></c-player-bar></div>
+</div>
+
+</body>
+</html>

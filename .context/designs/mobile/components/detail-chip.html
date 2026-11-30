@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — DetailChip</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="A detail a step needs: heat, temperature, size, time or a tool. Shown only when the post gives it." />
+<template><span class="detail-chip"><i data-lucide="{icon}"></i>{label}</span></template>
+</head>
+<body data-component="detail-chip" data-group="Recipe">
+
+<div class="cells">
+<c-detail-chip icon="flame" label="Medium flame"></c-detail-chip><c-detail-chip icon="thermometer" label="200°C"></c-detail-chip><c-detail-chip icon="ruler" label="Quarters"></c-detail-chip><c-detail-chip icon="timer" label="20–25 min"></c-detail-chip><c-detail-chip icon="cooking-pot" label="Oven"></c-detail-chip>
+</div>
+
+</body>
+</html>

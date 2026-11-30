@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — Home</title>
+  <script src="../../shell.js"></script>
+  <meta name="description" data-state="data" content="Three shelves: To try is saved but not cooked yet, Favourites is what the cook hearted, History is what was added or cooked, by day. Everything else is in All recipes." />
+  <meta name="description" data-state="empty" content="First open: nothing to try, love or remember yet. The three ways in are the whole screen." />
+</head>
+<body data-page="home/home" data-status="review" data-journeys="Save a recipe, Cook a recipe">
+
+<div class="stage">
+  <div class="phone phone--page">
+    <div class="safe-top"></div>
+    <c-brand-head eyebrow="Monday, 30 November" heading="Home">
+      <a href="../library/all.html" data-link="side" class="w-10 h-10 grid place-items-center rounded-pill bg-surface border border-line text-ink-2" aria-label="Search"><i data-lucide="search" class="w-5 h-5"></i></a>
+    </c-brand-head>
+
+    <div data-state="data" class="flex-1 pb-6">
+      <c-section-label label="To try" aside="3 not cooked yet" class="block px-5 mt-1"></c-section-label>
+      <div class="carousel mt-2">
+        <c-recipe-tile kind="liquid" icon="soup" heading="Jowar soup" creator="Hebbars Kitchen" platform="Instagram"></c-recipe-tile>
+        <c-recipe-tile kind="sweet" icon="cookie" heading="Eggless chocolate wafer rolls" creator="Neha Deepak Shah" platform="Instagram"></c-recipe-tile>
+        <c-recipe-tile kind="dairy" icon="cooking-pot" heading="Paneer butter masala" creator="Hebbars Kitchen" platform="YouTube"></c-recipe-tile>
+      </div>
+
+      <c-section-label label="Favourites" aside="2" class="block px-5 mt-6"></c-section-label>
+      <div class="carousel mt-2">
+        <c-recipe-tile href="../recipe/recipe.html" kind="spice" icon="flame" heading="Corn ribs" creator="Andy Cooks" platform="TikTok" fav></c-recipe-tile>
+        <c-recipe-tile kind="grain" icon="utensils" heading="Kande pohe" creator="Food and Frolic" platform="YouTube" fav></c-recipe-tile>
+      </div>
+
+      <c-section-label label="History" aside="Added and cooked" class="block px-5 mt-6"></c-section-label>
+      <div class="panel mx-5 mt-2 px-4 py-1">
+        <p class="text-xs font-bold text-ink-2 pt-3">Today</p>
+        <c-history-row variant="added" time="8:10 pm" kind="liquid" icon="soup" heading="Jowar soup" sub="screen recording"></c-history-row>
+        <p class="text-xs font-bold text-ink-2 pt-3 border-t border-line mt-1">Yesterday</p>
+        <c-history-row variant="cooked" time="7:40 pm" kind="spice" icon="flame" heading="Corn ribs" sub="for 4, as a side"></c-history-row>
+        <c-history-row variant="cooked" time="9:05 am" kind="grain" icon="utensils" heading="Kande pohe" sub="for 2"></c-history-row>
+        <p class="text-xs font-bold text-ink-2 pt-3 border-t border-line mt-1">Saturday, 28 November</p>
+        <c-history-row variant="added" time="6:30 pm" kind="dairy" icon="cooking-pot" heading="Paneer butter masala" sub="YouTube link"></c-history-row>
+      </div>
+
+      <a href="../library/all.html" class="flex items-center justify-between mx-5 mt-4 p-4 panel no-underline text-inherit">
+        <span class="flex items-center gap-3"><span class="puck bg-brand-50 text-brand-600"><i data-lucide="book-open"></i></span><span class="text-base font-bold">All recipes</span></span>
+        <span class="flex items-center gap-1 text-sm text-ink-3">5<i data-lucide="chevron-right" class="w-5 h-5"></i></span>
+      </a>
+    </div>
+
+    <div data-state="empty" class="flex-1 px-5">
+      <div class="panel p-5 mt-2 text-center">
+        <span class="w-16 h-16 mx-auto rounded-xl bg-brand-50 text-brand-600 grid place-items-center"><i data-lucide="book-open" class="w-8 h-8"></i></span>
+        <p class="text-xl font-bold mt-4">Keep the recipes you find</p>
+        <p class="text-base text-ink-2 mt-2">Bring one in from TikTok, Instagram, YouTube or Facebook. You check it before it is saved.</p>
+      </div>
+      <c-section-label label="Three ways in" class="block mt-6"></c-section-label>
+      <div class="grid grid-cols-3 gap-2 mt-2">
+        <c-way-tile href="../import/add.html" icon="link" label="Paste a link" sub="Any of 4 apps"></c-way-tile>
+        <c-way-tile icon="share-2" label="Share to us" sub="From the post"></c-way-tile>
+        <c-way-tile icon="video" label="Recording" sub="Recipe on screen"></c-way-tile>
+      </div>
+    </div>
+
+    <div class="pin-bottom">
+      <c-tab-bar home="../home/home.html" add="../import/add.html" you="../settings/settings.html" on-home></c-tab-bar>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

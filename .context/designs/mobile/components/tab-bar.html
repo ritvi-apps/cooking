@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>APPNAME — TabBar</title>
   <script src="../../shell.js" data-view="components"></script>
-  <meta name="description" content="Recipes, the big Add in the middle, and the cook's own settings." />
-<template><div class="flex items-end justify-around h-[82px] pb-6 bg-surface border-t border-line"><a href="{library}" class="tab-item is-on no-underline"><i data-lucide="book-open"></i>Recipes</a><a href="{add}" class="tab-item no-underline text-brand-600"><span class="w-14 h-14 -mt-7 rounded-pill bg-brand-600 text-ink-inverse grid place-items-center shadow-fab border-4 border-surface"><i data-lucide="plus"></i></span>Add</a><a class="tab-item no-underline"><i data-lucide="user"></i>You</a></div></template>
+  <meta name="description" content="Home, the big Add in the middle, and the cook's own settings." />
+<template><div class="flex items-end justify-around h-[82px] pb-6 bg-surface border-t border-line"><a href="{home}" class="tab-item {on-home?is-on:} no-underline"><i data-lucide="house"></i>Home</a><a href="{add}" class="tab-item no-underline text-brand-600"><span class="w-14 h-14 -mt-7 rounded-pill bg-brand-600 text-ink-inverse grid place-items-center shadow-fab border-4 border-surface"><i data-lucide="plus"></i></span>Add</a><a href="{you}" class="tab-item {on-you?is-on:} no-underline"><i data-lucide="user"></i>You</a></div></template>
 </head>
 <body data-component="tab-bar" data-group="Navigation">
 
 <div class="cells">
-<div class="w-[390px]"><c-tab-bar library="#" add="#"></c-tab-bar></div>
+<div class="w-[390px]"><c-tab-bar home="#" on-home add="#"></c-tab-bar></div>
 </div>
 
 </body>

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APPNAME — RecipeTile</title>
+  <script src="../../shell.js" data-view="components"></script>
+  <meta name="description" content="A recipe in a row that scrolls sideways: To try and Favourites." />
+<template><a class="flex-none w-[150px] panel overflow-hidden no-underline text-inherit"><span class="relative h-[92px] grid place-items-center bg-ing-{kind}-bg text-ing-{kind}-fg"><i data-lucide="{icon}" class="w-10 h-10"></i><span class="absolute top-2 right-2 w-7 h-7 rounded-pill bg-surface grid place-items-center {fav?text-brand-600:text-ink-3}"><i data-lucide="heart" class="w-4 h-4 {fav?fill-current:}"></i></span></span><span class="block p-2.5"><span class="block text-sm font-bold leading-snug line-clamp-2 min-h-[38px]">{heading}</span><span class="block text-2xs text-ink-3 mt-1 truncate">{creator} · {platform}</span></span></a></template>
+</head>
+<body data-component="recipe-tile" data-group="Library">
+
+<div class="cells">
+<c-recipe-tile kind="liquid" icon="soup" heading="Jowar soup" creator="Hebbars Kitchen" platform="Instagram"></c-recipe-tile><c-recipe-tile kind="spice" icon="flame" heading="Corn ribs" creator="Andy Cooks" platform="TikTok" fav></c-recipe-tile>
+</div>
+
+</body>
+</html>

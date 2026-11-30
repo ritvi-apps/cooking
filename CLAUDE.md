@@ -11,6 +11,8 @@ scales. Global from day one. Design only: nothing is built.
 - **Source tag**: where an ingredient came from: caption, said, on screen, or seen only.
 - **Review**: the cook checks the import; nothing is saved before approval.
 - **Course**: main or side. A side is half a portion per person.
+- **Detail chip**: heat, temperature, size, time or tool under a step; only from the post.
+- **To try**: saved, never cooked.
 
 ## Wiki
 
