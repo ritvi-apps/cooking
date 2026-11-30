@@ -31,3 +31,7 @@ One line per page. Rules: `.claude/rules/wiki.md`.
 - [palak-paneer](surfaces/palak-paneer.md) — These six ingredient links are why the six dossiers exist
 - [recipes](surfaces/recipes.md) — Not a wishlist
 - [tomato](surfaces/tomato.md) — This is the reference for the bento dossier
+
+## Synthesis
+- [video-recipe-market](synthesis/video-recipe-market.md) — 35+ apps turn video links into recipes; who earns, what it costs, why access is the hard part.
+- [video-recipe-feature-map](synthesis/video-recipe-feature-map.md) — Table stakes, later features and the gaps no top app covers, for the video-to-recipe idea.
