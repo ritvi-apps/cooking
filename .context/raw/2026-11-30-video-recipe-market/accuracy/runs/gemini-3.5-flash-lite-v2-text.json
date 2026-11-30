@@ -1,0 +1,117 @@
+{
+ "result": {
+  "is_recipe": true,
+  "title": "Maharashtrian Style Pohe",
+  "servings": null,
+  "ingredients": [
+   {
+    "amount": "1",
+    "unit": "cup",
+    "name": "pohe",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "salt",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "turmeric",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "oil",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "mustard seeds",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "cumin seeds",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "green chillies",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "curry leaves",
+    "source": "caption"
+   },
+   {
+    "amount": "2 to 3",
+    "unit": "tbsp",
+    "name": "peanuts",
+    "source": "caption"
+   },
+   {
+    "amount": "1",
+    "unit": null,
+    "name": "onion",
+    "source": "caption"
+   },
+   {
+    "amount": "1",
+    "unit": "small",
+    "name": "potato",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "sugar",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "coriander leaves",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "grated coconut",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "lemon juice",
+    "source": "caption"
+   }
+  ],
+  "steps": [],
+  "notes": "The post provides an ingredient list but does not include step-by-step instructions."
+ },
+ "usage": {
+  "promptTokenCount": 472,
+  "candidatesTokenCount": 639,
+  "totalTokenCount": 1111,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 472
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "video": 2,
+ "mode": "text",
+ "seconds": 1.6
+}

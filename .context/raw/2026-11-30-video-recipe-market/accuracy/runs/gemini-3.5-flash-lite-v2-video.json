@@ -1,0 +1,110 @@
+{
+ "result": {
+  "is_recipe": true,
+  "title": "Pohe",
+  "servings": null,
+  "ingredients": [
+   {
+    "amount": null,
+    "unit": null,
+    "name": "pohe",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "oil",
+    "source": "guessed"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "peanuts",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "mustard seeds",
+    "source": "guessed"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "curry leaves",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "onions",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "potatoes",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "salt",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "sugar",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "lemon juice",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "coriander leaves",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "grated coconut",
+    "source": "seen_only"
+   }
+  ],
+  "steps": [
+   "Rinse the pohe with water in a bowl.",
+   "Fry peanuts in oil in a pan, then remove them.",
+   "Add mustard seeds and curry leaves to oil.",
+   "Fry onions and potatoes, cover and cook until potatoes are soft.",
+   "Add the rinsed pohe and peanuts, mix well, and cover again.",
+   "Add sugar, lemon juice, coriander leaves, and grated coconut, mix and enjoy."
+  ],
+  "notes": "Pohe is a classic Maharashtrian breakfast dish made with flattened rice, seasoned with spices, peanuts, and potatoes."
+ },
+ "usage": {
+  "promptTokenCount": 3176,
+  "candidatesTokenCount": 495,
+  "totalTokenCount": 3671,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 3003
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 173
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "video": 2,
+ "mode": "video",
+ "seconds": 3.2
+}

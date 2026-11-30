@@ -1,0 +1,26 @@
+{
+ "result": {
+  "is_recipe": false,
+  "title": "Paneer Butter Masala",
+  "servings": null,
+  "ingredients": [],
+  "steps": [],
+  "notes": "The post provides a description and an external link to the recipe, but does not contain the actual ingredients or steps within the text."
+ },
+ "usage": {
+  "promptTokenCount": 391,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 467,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 391
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "video": 1,
+ "mode": "text",
+ "seconds": 1.3
+}

@@ -1,0 +1,86 @@
+{
+ "result": {
+  "is_recipe": true,
+  "title": "No Oven Chocolate Wafer Rolls",
+  "servings": null,
+  "ingredients": [
+   {
+    "amount": "1/4 cup + 2 tbsp",
+    "unit": null,
+    "name": "Flour (Atta or All Purpose)",
+    "source": "caption"
+   },
+   {
+    "amount": "2 & 1/2",
+    "unit": "tsp",
+    "name": "Cocoa Powder",
+    "source": "caption"
+   },
+   {
+    "amount": "1/4",
+    "unit": "tsp",
+    "name": "Baking Powder",
+    "source": "caption"
+   },
+   {
+    "amount": "A pinch",
+    "unit": null,
+    "name": "salt",
+    "source": "caption"
+   },
+   {
+    "amount": "1/4",
+    "unit": "cup",
+    "name": "Powdered sugar",
+    "source": "caption"
+   },
+   {
+    "amount": "1",
+    "unit": "tbsp",
+    "name": "Oil",
+    "source": "caption"
+   },
+   {
+    "amount": "1/4",
+    "unit": "cup",
+    "name": "Warm Milk",
+    "source": "caption"
+   },
+   {
+    "amount": "A little",
+    "unit": null,
+    "name": "vanilla essence",
+    "source": "caption"
+   },
+   {
+    "amount": "Some",
+    "unit": null,
+    "name": "chocolate spread for filling",
+    "source": "caption"
+   }
+  ],
+  "steps": [
+   "Simply mix all of this to make a smooth batter.",
+   "Use a non stick pan, warm it slightly & spread the batter. Make sure it is thin.",
+   "Cook this on medium flame for 5 minutes & then flip & cook for 30 to 40 seconds. Roll it immediately.",
+   "In case the roll is not crisp enough, just cook the roll on all sides on low flame until crispy."
+  ],
+  "notes": "You got to be quick when rolling the wafer roll, it will start hardening quick. Hold it for 30 seconds for it to hold the shape."
+ },
+ "usage": {
+  "promptTokenCount": 474,
+  "candidatesTokenCount": 405,
+  "totalTokenCount": 879,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 474
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "video": 3,
+ "mode": "text",
+ "seconds": 1.6
+}

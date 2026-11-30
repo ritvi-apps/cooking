@@ -1,0 +1,174 @@
+{
+ "result": {
+  "is_recipe": true,
+  "title": "Paneer Butter Masala",
+  "servings": null,
+  "ingredients": [
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "butter",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "oil",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": null,
+    "name": "onion sliced",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "inch",
+    "name": "ginger",
+    "source": "on_screen"
+   },
+   {
+    "amount": "3",
+    "unit": "clove",
+    "name": "garlic",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": null,
+    "name": "tomato chopped",
+    "source": "on_screen"
+   },
+   {
+    "amount": "10",
+    "unit": null,
+    "name": "cashew",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "tbsp",
+    "name": "butter",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "pods",
+    "name": "cardamom",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": null,
+    "name": "bay leaf",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/4",
+    "unit": "tsp",
+    "name": "turmeric",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "chilli powder",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/4",
+    "unit": "tsp",
+    "name": "garam masala",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/4",
+    "unit": "tsp",
+    "name": "cumin powder",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "cup",
+    "name": "water",
+    "source": "on_screen"
+   },
+   {
+    "amount": "half",
+    "unit": "tsp",
+    "name": "sugar",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "salt",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "tbsp",
+    "name": "fresh cream",
+    "source": "on_screen"
+   },
+   {
+    "amount": "20",
+    "unit": "cubes",
+    "name": "paneer",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "tbsp",
+    "name": "coriander finely chopped",
+    "source": "on_screen"
+   },
+   {
+    "amount": "half",
+    "unit": "tsp",
+    "name": "kasuri methi crushed",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/4",
+    "unit": "tsp",
+    "name": "garam masala",
+    "source": "on_screen"
+   }
+  ],
+  "steps": [
+   "Saute butter, oil, onion, ginger, and garlic well until changes colour.",
+   "Add tomato and cashew, and saute well until oil coated.",
+   "Cook 10 minutes, cool completely, and blend into a smooth paste.",
+   "Heat butter, cardamom, and bay leaf, and saute well until turns aromatic.",
+   "Add turmeric, chilli powder, garam masala, and cumin powder, and saute on low flame without burning.",
+   "Add onion tomato paste, saute well, keep stirring, and cook on medium flame until thickens and oil separates.",
+   "Add water, sugar, and salt, and mix well to adjust consistency.",
+   "Add fresh cream, mix well, and combine well.",
+   "Add paneer, mix well, and simmer 10 minutes until cooked completely with perfect consistency.",
+   "Add coriander, kasuri methi, and garam masala, and mix well."
+  ],
+  "notes": ""
+ },
+ "usage": {
+  "promptTokenCount": 16285,
+  "candidatesTokenCount": 1168,
+  "totalTokenCount": 17453,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 16112
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 173
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "video": 1,
+ "mode": "video",
+ "seconds": 8.1
+}

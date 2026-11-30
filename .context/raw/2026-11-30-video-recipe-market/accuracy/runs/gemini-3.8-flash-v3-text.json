@@ -1,0 +1,89 @@
+{
+ "result": {
+  "is_recipe": true,
+  "title": "No Oven Chocolate Wafer Rolls",
+  "servings": null,
+  "ingredients": [
+   {
+    "amount": "1/4 cup + 2 tbsp",
+    "unit": null,
+    "name": "flour (atta or all purpose)",
+    "source": "caption"
+   },
+   {
+    "amount": "2 1/2",
+    "unit": "tsp",
+    "name": "cocoa powder",
+    "source": "caption"
+   },
+   {
+    "amount": "1/4",
+    "unit": "tsp",
+    "name": "baking powder",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": "pinch",
+    "name": "salt",
+    "source": "caption"
+   },
+   {
+    "amount": "1/4",
+    "unit": "cup",
+    "name": "powdered sugar",
+    "source": "caption"
+   },
+   {
+    "amount": "1",
+    "unit": "tbsp",
+    "name": "oil",
+    "source": "caption"
+   },
+   {
+    "amount": "1/4",
+    "unit": "cup",
+    "name": "warm milk",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "vanilla essence",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "chocolate spread (for filling)",
+    "source": "caption"
+   }
+  ],
+  "steps": [
+   "Mix the flour, cocoa powder, baking powder, salt, powdered sugar, oil, warm milk, and vanilla essence together to make a smooth batter.",
+   "Warm a non-stick pan slightly and spread the batter thinly.",
+   "Cook on medium flame for 5 minutes, then flip and cook for 30 to 40 seconds.",
+   "Roll it immediately while still warm.",
+   "If the roll is not crisp enough, cook the roll on all sides on low flame until crispy.",
+   "Fill with chocolate spread."
+  ],
+  "notes": "Be quick when rolling the wafer roll as it will start hardening quickly. Hold it in place for 30 seconds to help it hold its shape."
+ },
+ "usage": {
+  "promptTokenCount": 474,
+  "candidatesTokenCount": 576,
+  "totalTokenCount": 1766,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 474
+   }
+  ],
+  "thoughtsTokenCount": 716,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.8-flash",
+ "video": 3,
+ "mode": "text",
+ "seconds": 10.1
+}

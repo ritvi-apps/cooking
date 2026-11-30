@@ -1,0 +1,26 @@
+{
+ "result": {
+  "is_recipe": false,
+  "title": "Healthy Jowar Soup",
+  "servings": null,
+  "ingredients": [],
+  "steps": [],
+  "notes": "The provided text only contains the title, description, and hashtags for a recipe, but does not include any actual ingredient measurements or preparation steps."
+ },
+ "usage": {
+  "promptTokenCount": 481,
+  "candidatesTokenCount": 78,
+  "totalTokenCount": 559,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 481
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "video": 4,
+ "mode": "text",
+ "seconds": 0.8
+}

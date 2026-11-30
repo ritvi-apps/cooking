@@ -1,0 +1,27 @@
+{
+ "result": {
+  "is_recipe": false,
+  "title": "paneer butter masala recipe",
+  "servings": null,
+  "ingredients": [],
+  "steps": [],
+  "notes": "The provided text contains only introductory and promotional descriptions linking to a website, without providing ingredients or cooking steps."
+ },
+ "usage": {
+  "promptTokenCount": 391,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 556,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 391
+   }
+  ],
+  "thoughtsTokenCount": 108,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.8-flash",
+ "video": 1,
+ "mode": "text",
+ "seconds": 4.1
+}

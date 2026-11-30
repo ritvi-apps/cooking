@@ -1,0 +1,70 @@
+{
+ "result": {
+  "is_recipe": true,
+  "title": "Corn Ribs",
+  "servings": null,
+  "ingredients": [
+   {
+    "amount": "4",
+    "unit": null,
+    "name": "corn on the cob",
+    "source": "caption"
+   },
+   {
+    "amount": "2",
+    "unit": "tbsp",
+    "name": "olive oil",
+    "source": "caption"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "salt",
+    "source": "caption"
+   },
+   {
+    "amount": "1",
+    "unit": "tbsp",
+    "name": "wattleseed",
+    "source": "caption"
+   },
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "mountain pepper",
+    "source": "caption"
+   },
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "lemon myrtle",
+    "source": "caption"
+   }
+  ],
+  "steps": [
+   "Preheat your oven to 200°C (392°F).",
+   "Cut the corn into quarters (be careful, as the cobs are hard to cut through).",
+   "Place the corn quarters into a bowl with the olive oil, salt, and spices (or any spices you wish).",
+   "Toss well and place them onto an oiled tray.",
+   "Roast in the oven for 20-25 minutes."
+  ],
+  "notes": ""
+ },
+ "usage": {
+  "promptTokenCount": 328,
+  "candidatesTokenCount": 277,
+  "totalTokenCount": 1391,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 328
+   }
+  ],
+  "thoughtsTokenCount": 786,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.8-flash",
+ "video": 5,
+ "mode": "text",
+ "seconds": 9.8
+}

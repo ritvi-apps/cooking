@@ -1,0 +1,178 @@
+{
+ "result": {
+  "is_recipe": true,
+  "title": "Restaurant Style Paneer Butter Masala",
+  "servings": null,
+  "ingredients": [
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "butter",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "oil",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": null,
+    "name": "onion, sliced",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "inch",
+    "name": "ginger",
+    "source": "on_screen"
+   },
+   {
+    "amount": "3",
+    "unit": "cloves",
+    "name": "garlic",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": null,
+    "name": "tomatoes, chopped",
+    "source": "on_screen"
+   },
+   {
+    "amount": "10",
+    "unit": null,
+    "name": "cashews (kaju)",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "tbsp",
+    "name": "butter",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "pods",
+    "name": "cardamom",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": null,
+    "name": "bay leaf",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/4",
+    "unit": "tsp",
+    "name": "turmeric",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "chilli powder",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/4",
+    "unit": "tsp",
+    "name": "garam masala",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/4",
+    "unit": "tsp",
+    "name": "cumin powder",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "cup",
+    "name": "water",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/2",
+    "unit": "tsp",
+    "name": "sugar",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1",
+    "unit": "tsp",
+    "name": "salt",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "tbsp",
+    "name": "fresh cream",
+    "source": "on_screen"
+   },
+   {
+    "amount": "20",
+    "unit": "cubes",
+    "name": "paneer (cottage cheese)",
+    "source": "on_screen"
+   },
+   {
+    "amount": "2",
+    "unit": "tbsp",
+    "name": "coriander, finely chopped",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/2",
+    "unit": "tsp",
+    "name": "kasuri methi, crushed",
+    "source": "on_screen"
+   },
+   {
+    "amount": "1/4",
+    "unit": "tsp",
+    "name": "garam masala (for finishing)",
+    "source": "on_screen"
+   }
+  ],
+  "steps": [
+   "In a pan, heat 1 tsp butter and 1 tsp oil.",
+   "Add 1 sliced onion, 1 inch ginger, and 3 cloves of garlic. Sauté well until the onions change color.",
+   "Add 2 chopped tomatoes and 10 cashews. Sauté until coated with oil.",
+   "Cover and cook on medium flame for 10 minutes until soft and mushy.",
+   "Allow the mixture to cool completely, then transfer to a blender and blend into a smooth paste.",
+   "In the same pan, heat 2 tbsp butter. Add 2 cardamom pods and 1 bay leaf, sautéing until aromatic.",
+   "Keep flame low and add 1/4 tsp turmeric, 1 tsp chilli powder, 1/4 tsp garam masala, and 1/4 tsp cumin powder. Sauté gently, making sure not to burn the spices.",
+   "Add the blended onion-tomato paste and sauté well, stirring continuously on medium flame until the paste thickens and oil separates.",
+   "Add 1 cup water, 1/2 tsp sugar, and 1 tsp salt. Mix thoroughly to adjust consistency.",
+   "Stir in 2 tbsp fresh cream and mix until well combined.",
+   "Add 20 cubes of paneer and mix gently.",
+   "Cover and simmer for 10 minutes until cooked through.",
+   "Finish by adding 2 tbsp finely chopped coriander, 1/2 tsp crushed kasuri methi, and an additional 1/4 tsp garam masala. Mix well and serve hot."
+  ],
+  "notes": "Garnish with a drizzle of fresh cream and coriander leaves before serving."
+ },
+ "usage": {
+  "promptTokenCount": 16285,
+  "candidatesTokenCount": 1342,
+  "totalTokenCount": 18448,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 16112
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 173
+   }
+  ],
+  "thoughtsTokenCount": 821,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.8-flash",
+ "video": 1,
+ "mode": "video",
+ "seconds": 17.1
+}

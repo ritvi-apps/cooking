@@ -1,0 +1,125 @@
+{
+ "result": {
+  "is_recipe": true,
+  "title": "Maharashtrian Kanda Batata Poha",
+  "servings": null,
+  "ingredients": [
+   {
+    "amount": "1",
+    "unit": "cup",
+    "name": "poha (flattened rice)",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "water (for rinsing)",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "salt",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "cooking oil",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "peanuts",
+    "source": "spoken"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "mustard seeds",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "curry leaves",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "green chillies, chopped",
+    "source": "seen_only"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "onion, finely chopped",
+    "source": "spoken"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "potato, diced",
+    "source": "spoken"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "sugar",
+    "source": "spoken"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "lemon juice",
+    "source": "spoken"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "fresh coriander leaves, chopped",
+    "source": "spoken"
+   },
+   {
+    "amount": null,
+    "unit": null,
+    "name": "grated coconut",
+    "source": "spoken"
+   }
+  ],
+  "steps": [
+   "Rinse the poha under running water, drain completely, sprinkle with salt, and gently toss together.",
+   "Heat oil in a pan, fry the peanuts until golden brown and crispy, then remove and set aside.",
+   "In the same oil, add mustard seeds, curry leaves, and green chillies to make the tadka.",
+   "Add chopped onions, diced potatoes, and salt. Cover with a lid and cook until the potatoes soften.",
+   "Add the rinsed poha and fried peanuts to the pan and gently mix until evenly combined.",
+   "Cover with a lid for a short time to let it steam through.",
+   "Finish by adding sugar, freshly squeezed lemon juice, chopped coriander leaves, and freshly grated coconut.",
+   "Serve hot garnished with a wedge of lemon."
+  ],
+  "notes": "Exact measurements were not specified in the video commentary except for the cup of poha shown."
+ },
+ "usage": {
+  "promptTokenCount": 3176,
+  "candidatesTokenCount": 798,
+  "totalTokenCount": 4929,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 3003
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 173
+   }
+  ],
+  "thoughtsTokenCount": 955,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.8-flash",
+ "video": 2,
+ "mode": "video",
+ "seconds": 15.4
+}
