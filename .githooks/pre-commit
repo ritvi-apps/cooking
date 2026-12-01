@@ -1,0 +1,13 @@
+#!/bin/sh
+# .context/raw/ is immutable: new files may be added, existing ones never change.
+bad=$(git diff --cached --name-status -M | awk -F'\t' '
+	$1 ~ /^A/ { next }
+	$1 ~ /^C/ { next }
+	$1 ~ /^R/ { if ($2 ~ /^\.context\/raw\//) print $1 "\t" $2 " -> " $3; next }
+	$2 ~ /^\.context\/raw\// { print $1 "\t" $2 }
+')
+if [ -n "$bad" ]; then
+	echo "pre-commit: .context/raw/ is immutable. Add a new file instead of changing these:" >&2
+	echo "$bad" >&2
+	exit 1
+fi
