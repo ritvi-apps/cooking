@@ -14,6 +14,10 @@ horizon: 2026-12-21
 3. [ ] T003 Test more screen recordings (5+ reels, Hindi and English) and the
        Instagram Business Discovery and TikTok oEmbed caption routes.
 
+4. [ ] T005 Add screen (`import/add.html:59`): the screen-recording puck uses
+       `src.screen` colours for the input, not an ingredient's source. Give it a
+       neutral colour so `node scripts/check-designs.mjs` passes.
+
 ## Later
 
 - [ ] T004 Design settings, sign-in and the paywall (`design.js` → `missing`).
