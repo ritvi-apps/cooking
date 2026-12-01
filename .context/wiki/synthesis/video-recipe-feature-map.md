@@ -31,7 +31,7 @@ Meal plan (7, two only as a tab) · nutrition (5) · photo or screenshot import 
 | Hindi / Hinglish creators | ReciMe review: "struggle with some accents and… slang" | the 2026-11-04 revisit test |
 
 ## 4. Paywall shape seen
-Free quota with a badge ("3 left", "0 of 3", "2/35 ce mois"); paid $2.99–$9.99 a month or $24.99–$99.99 a year. The top complaint is this paywall.
+Free quota with a badge ("3 left", "0 of 3", "2/35 ce mois"); paid $2.99, $9.99 a month or $24.99, $99.99 a year. The top complaint is this paywall.
 
 ## 5. Left out on purpose
 Discover feed, buy-online links, calendar sync, ChatGPT connector, household accounts: each is in 1–2 apps and has no tie to a complaint.

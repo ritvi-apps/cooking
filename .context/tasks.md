@@ -3,7 +3,7 @@ updated: 2026-11-30
 horizon: 2026-12-21
 ---
 
-# Tasks — APPNAME
+# Tasks: APPNAME
 
 ## Now
 

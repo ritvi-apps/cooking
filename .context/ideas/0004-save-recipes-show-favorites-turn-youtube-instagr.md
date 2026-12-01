@@ -11,9 +11,9 @@ Added 2026-11-30: Facebook links and audio clips as input; scale servings; scale
 Market review: [video-recipe-market](../wiki/synthesis/video-recipe-market.md).
 
 ## Decision
-- Worth building: no (re-checked 2026-11-30) — at least 35 apps already import from video links, 25 of them new in 2025–2026. On-screen ingredient detection is already in Deglaze, Pluck and ReciReel; serving scaling, Facebook and sharing are in all the big ones. See [video-recipe-market](../wiki/synthesis/video-recipe-market.md).
+- Worth building: no (re-checked 2026-11-30), at least 35 apps already import from video links, 25 of them new in 2025–2026. On-screen ingredient detection is already in Deglaze, Pluck and ReciReel; serving scaling, Facebook and sharing are in all the big ones. See [video-recipe-market](../wiki/synthesis/video-recipe-market.md).
 - Kill reason checked: "someone already does it well, for free or cheap". Found again. The only feature no app claims is side-vs-main scaling, too small to sell an app on.
-- Earnings fact: the visible indie apps in this exact niche make $0–$268 a month (TrustMRR, verified); the leader is funded and modeled at $1M+ a month.
+- Earnings fact: the visible indie apps in this exact niche make $0, $268 a month (TrustMRR, verified); the leader is funded and modeled at $1M+ a month.
 - For the owner's own use: use the free tier of an existing app (Pestle or Deglaze). hamburg stays the cookbook of dishes that were cooked and liked ([growth-rule](../wiki/concepts/growth-rule.md)).
 - Revisit if: a test shows these apps fail on Hindi or Hinglish cooking videos, or on Indian vegetarian dishes. Test it by importing 10 such links into each of the top 3 apps and counting the wrong imports.
 
